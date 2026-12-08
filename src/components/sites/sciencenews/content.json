@@ -1,0 +1,672 @@
+{
+  "featured": [
+    {
+      "title": "Theoretical physicists brace for AI’s impact",
+      "href": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "category": "Physics",
+      "categoryHref": "https://www.sciencenews.org/topic/physics",
+      "author": "Emily Conover",
+      "date": "December 4, 2026",
+      "excerpt": "As AI begins to pervade theoretical physics, researchers face concerns about who has access to the best AI tools and the answers they spit out.",
+      "image": "/sites/sciencenews/images/ai-physics.jpg",
+      "alt": "People fall, glide, and surf along a wavy spacetime disrupted by a glowing orb representing AI.",
+      "video": false
+    },
+    {
+      "title": "Can a Planet X2 explain the oddities of the outer solar system?",
+      "href": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+      "category": "Astronomy",
+      "categoryHref": "https://www.sciencenews.org/topic/astronomy",
+      "author": "Meghan Bartels",
+      "date": "December 4, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/planet-x2.jpg",
+      "alt": "This illustration shows a planet with a crescent of visible against a dark space background.",
+      "video": false
+    },
+    {
+      "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+      "href": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+      "category": "Anthropology",
+      "categoryHref": "https://www.sciencenews.org/topic/anthropology",
+      "author": "Jake Buehler",
+      "date": "December 3, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/wallaby.jpg",
+      "alt": "A small kangaroo-like creature known as a wallaby feeds on grass, with several pieces of greenery hanging out of its mouth.",
+      "video": false
+    },
+    {
+      "title": "An old weapon against malaria might work again",
+      "href": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
+      "category": "Health & Medicine",
+      "categoryHref": "https://www.sciencenews.org/topic/health-medicine",
+      "author": "Tina Hesman Saey",
+      "date": "December 3, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/malaria.jpg",
+      "alt": "A woman in a pink dress with a leaping deer pattern carrying a baby in a sling on her back approaches a line of people waiting to have their children vaccinated against malaria.",
+      "video": false
+    },
+    {
+      "title": "Starting HPV shots earlier could protect more kids from cancer",
+      "href": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "category": "Health & Medicine",
+      "categoryHref": "https://www.sciencenews.org/topic/health-medicine",
+      "author": "Aimee Cunningham",
+      "date": "December 2, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/hpv-vaccine.jpg",
+      "alt": "A boy in a red shirt gets a vaccination from a woman doctor with short hair and glasses.",
+      "video": false
+    },
+    {
+      "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+      "href": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+      "category": "Astronomy",
+      "categoryHref": "https://www.sciencenews.org/topic/astronomy",
+      "author": "Meghan Bartels",
+      "date": "December 2, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/gaia.jpg",
+      "alt": "Black wisps in space float along a bright orange line of light against black space",
+      "video": false
+    },
+    {
+      "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+      "href": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+      "category": "Microbes",
+      "categoryHref": "https://www.sciencenews.org/topic/microbes",
+      "author": "Allie Skalnik",
+      "date": "December 1, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/amoeba.jpg",
+      "alt": "An illustration of microscopic blobby amoebas colored in red",
+      "video": false
+    }
+  ],
+  "trending": [
+    {
+      "title": "Drugs like Ozempic may help reverse chronic kidney disease",
+      "href": "https://www.sciencenews.org/article/semaglutide-chronic-kidney-disease",
+      "category": "Health & Medicine",
+      "categoryHref": "https://www.sciencenews.org/topic/health-medicine",
+      "author": "Rachel Fairbank",
+      "date": "November 9, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/kidney.jpg",
+      "alt": "A person is propped up in a hospital bed with tubes taped to her arm that show blood circulating from her body and through a machine next to her. The process, called hemodialysis, filters waste out of the blood when the kidneys can't.",
+      "video": false
+    },
+    {
+      "title": "Math’s holy grail, the Riemann hypothesis, appears solved with AI’s help",
+      "href": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+      "category": "Math",
+      "categoryHref": "https://www.sciencenews.org/topic/math",
+      "author": "Emily Conover and Kathryn Hulick",
+      "date": "November 23, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/riemann.jpg",
+      "alt": "prime numbers are displayed on cubes",
+      "video": false
+    },
+    {
+      "title": "Two stars in the Andromeda galaxy merged before astronomers’ eyes",
+      "href": "https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao",
+      "category": "Astronomy",
+      "categoryHref": "https://www.sciencenews.org/topic/astronomy",
+      "author": "Meghan Bartels",
+      "date": "November 18, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/andromeda.jpg",
+      "alt": "Image of the Andromeda galaxy on a black background with its swirls shown in blue and pink",
+      "video": false
+    },
+    {
+      "title": "This year’s El Niño is unlike any other on record",
+      "href": "https://www.sciencenews.org/article/super-el-nino-historic-effect-hurricane",
+      "category": "Climate",
+      "categoryHref": "https://www.sciencenews.org/topic/climate",
+      "author": "Nikk Ogasa",
+      "date": "November 20, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/elnino.jpg",
+      "alt": "A map of Earth's oceans that shows the average temperature relative to baseline for November 14, 2026.",
+      "video": false
+    },
+    {
+      "title": "This magic mushroom can kill",
+      "href": "https://www.sciencenews.org/article/dark-magic-mushroom-psilocybin-amatoxin",
+      "category": "Life",
+      "categoryHref": "https://www.sciencenews.org/topic/life",
+      "author": "Tina Hesman Saey",
+      "date": "November 11, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/mushroom.jpg",
+      "alt": "A small brownish mushroom arches up from a mossy log",
+      "video": false
+    },
+    {
+      "title": "Australia’s legless geckos evolved like snakes did",
+      "href": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
+      "category": "Animals",
+      "categoryHref": "https://www.sciencenews.org/topic/animals",
+      "author": "Jake Buehler",
+      "date": "November 25, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/gecko.jpg",
+      "alt": "A long snakelike legless lizard on a bed of red sand",
+      "video": false
+    },
+    {
+      "title": "The notion of ‘positive masculinity’ is dividing the male studies field",
+      "href": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field",
+      "category": "Science & Society",
+      "categoryHref": "https://www.sciencenews.org/topic/science-society",
+      "author": "Sujata Gupta",
+      "date": "November 23, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/masculinity.jpg",
+      "alt": "A man flexes his mucles in front of a mirror. Some researchers view physical strength as a sign of masculinity while others say it's a basic human attribute.",
+      "video": false
+    },
+    {
+      "title": "These tiny snakes cartwheel to escape danger",
+      "href": "https://www.sciencenews.org/article/tiny-snakes-cartwheel-escape-video",
+      "category": "Animals",
+      "categoryHref": "https://www.sciencenews.org/topic/animals",
+      "author": "Maria Temming",
+      "date": "October 19, 2026",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/snake.jpg",
+      "alt": "A photo of a Pseudorabdion saravacense snake",
+      "video": false
+    }
+  ],
+  "scientists": [
+    {
+      "title": "Astronomer Isabel Angelo hunts for odd signals in telescope data",
+      "href": "https://www.sciencenews.org/article/telescope-data-isabel-angelo-sn-10",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/isabel.jpg",
+      "alt": "A black and white image of Isabel Angelo with a red block on the bottom third and a green-blue circle behind her",
+      "video": false
+    },
+    {
+      "title": "What can minerals tell us about Earth’s past? This geologist is finding out",
+      "href": "https://www.sciencenews.org/article/minerals-earth-geology-gabriela-farfan",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/farfan.jpg",
+      "alt": "An image of Gabriela Farfan holding a",
+      "video": true
+    },
+    {
+      "title": "How do tumors talk to nerves? This scientist is finding out",
+      "href": "https://www.sciencenews.org/article/tumors-talk-nerve-sn-10-sebnem-ece-eksi",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/eksi.jpg",
+      "alt": "A black and white image of Sebnem Ece Eksi with a purple circle and teal stripe behind her",
+      "video": false
+    },
+    {
+      "title": "Light is hard to block from every direction. This physicist found a way",
+      "href": "https://www.sciencenews.org/article/light-block-direction-physicist-sn10",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/martiniani.jpg",
+      "alt": "Black-and-white portrait of physicist Stefano Martiniani with his arms crossed, framed by a blue circle against a background of pale yellow and lavender dots with a red band along the bottom.",
+      "video": true
+    },
+    {
+      "title": "What helps land recover after fire? This ecologist looks to the past",
+      "href": "https://www.sciencenews.org/article/land-fire-jennifer-grenz-history-sn10",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/grenz.jpg",
+      "alt": "A black and white image of Jennifer Grenz with a green stripe and purple circle behind her",
+      "video": false
+    },
+    {
+      "title": "Food contains thousands of overlooked chemicals. This physicist is mapping them",
+      "href": "https://www.sciencenews.org/article/scientist-maps-food-chemicals-sn10",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/investors.jpg",
+      "alt": "A black and white portrait of Giulia Menichetti. She is positioned in front of a bright green circle, with a textured beige and yellow background.",
+      "video": true
+    },
+    {
+      "title": "This scientist proves which problems computers can’t solve quickly",
+      "href": "https://www.sciencenews.org/article/game-computer-sn-10-dor-minzer-problem",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/minzer.jpg",
+      "alt": "A black and white photo of Dor Minzer with a yellow stripe and teal circle behind him.",
+      "video": false
+    },
+    {
+      "title": "Why do flamingos dance while they eat? This scientist found out",
+      "href": "https://www.sciencenews.org/article/flamingos-dance-eat-scientist",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/jimenez.jpg",
+      "alt": "An image of Víctor Ortega Jiménez",
+      "video": true
+    },
+    {
+      "title": "How do scientists learn from failure? This researcher has clues",
+      "href": "https://www.sciencenews.org/article/scientists-learn-failure-sn-10-yian-yin",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/yin.jpg",
+      "alt": "A black and white photo of Yian Yin with a blue circle and red horizontal block behind him",
+      "video": false
+    },
+    {
+      "title": "The brain’s protective barrier also blocks medicine. This engineer wants a way through",
+      "href": "https://www.sciencenews.org/article/brain-protective-barrier-engineer-sn10",
+      "category": "",
+      "categoryHref": "",
+      "author": "",
+      "date": "",
+      "excerpt": "",
+      "image": "/sites/sciencenews/images/pinals.jpg",
+      "alt": "Black-and-white portrait of chemical engineer Rebecca Pinals smiling, framed by a green circle against a cream background with pale branching lines and a bright blue band along the bottom.",
+      "video": true
+    }
+  ],
+  "groups": [
+    {
+      "category": "Life",
+      "categoryHref": "https://www.sciencenews.org/topic/life",
+      "stories": [
+        {
+          "title": "This magic mushroom can kill",
+          "href": "https://www.sciencenews.org/article/dark-magic-mushroom-psilocybin-amatoxin",
+          "category": "",
+          "categoryHref": "",
+          "author": "Tina Hesman Saey",
+          "date": "November 11, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/mushroom.jpg",
+          "alt": "A small brownish mushroom arches up from a mossy log",
+          "video": false
+        },
+        {
+          "title": "Earwax’s surprisingly slippery but sticky properties deters insects",
+          "href": "https://www.sciencenews.org/article/earwax-slippery-sticky-deters-insects",
+          "category": "",
+          "categoryHref": "",
+          "author": "Elizabeth Pennisi",
+          "date": "November 4, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "After the dinosaurs died, the massive D. rex fungus ruled the woods",
+          "href": "https://www.sciencenews.org/article/d-rex-fungus-mushroom-dinosaurs-china",
+          "category": "",
+          "categoryHref": "",
+          "author": "Jake Buehler",
+          "date": "October 27, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Humans",
+      "categoryHref": "https://www.sciencenews.org/topic/humans",
+      "stories": [
+        {
+          "title": "How do scientists learn from failure? This researcher has clues",
+          "href": "https://www.sciencenews.org/article/scientists-learn-failure-sn-10-yian-yin",
+          "category": "",
+          "categoryHref": "",
+          "author": "Anna Mattson",
+          "date": "November 21, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/yin.jpg",
+          "alt": "A black and white photo of Yian Yin with a blue circle and red horizontal block behind him",
+          "video": false
+        },
+        {
+          "title": "Newborn survival improves when families receive financial support",
+          "href": "https://www.sciencenews.org/article/newborn-cash-support-survival",
+          "category": "",
+          "categoryHref": "",
+          "author": "Aimee Cunningham",
+          "date": "November 2, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "Why Epstein-Barr is the ‘everything virus’",
+          "href": "https://www.sciencenews.org/article/epstein-barr-virus-autoimmune",
+          "category": "",
+          "categoryHref": "",
+          "author": "Michael Marshall",
+          "date": "August 20, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Climate",
+      "categoryHref": "https://www.sciencenews.org/topic/climate",
+      "stories": [
+        {
+          "title": "This year’s El Niño is unlike any other on record",
+          "href": "https://www.sciencenews.org/article/super-el-nino-historic-effect-hurricane",
+          "category": "",
+          "categoryHref": "",
+          "author": "Nikk Ogasa",
+          "date": "November 20, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/elnino.jpg",
+          "alt": "A map of Earth's oceans that shows the average temperature relative to baseline for November 14, 2026.",
+          "video": false
+        },
+        {
+          "title": "An El Niño amped by climate change has California bracing for the worst",
+          "href": "https://www.sciencenews.org/article/el-nino-climate-change-california",
+          "category": "",
+          "categoryHref": "",
+          "author": "Carolyn Gramling",
+          "date": "November 20, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "Fossil fuel emissions are down in 2026. Green energy isn’t the reason",
+          "href": "https://www.sciencenews.org/article/fossil-fuel-emissions-down-2026-gas",
+          "category": "",
+          "categoryHref": "",
+          "author": "Nikk Ogasa",
+          "date": "November 9, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Astronomy",
+      "categoryHref": "https://www.sciencenews.org/topic/astronomy",
+      "stories": [
+        {
+          "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
+          "href": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
+          "category": "",
+          "categoryHref": "",
+          "author": "Meghan Bartels",
+          "date": "November 25, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/supernova.jpg",
+          "alt": "A swirly galaxy image has a bright blue spot that is a newly captured supernova.",
+          "video": false
+        },
+        {
+          "title": "Two stars in the Andromeda galaxy merged before astronomers’ eyes",
+          "href": "https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao",
+          "category": "",
+          "categoryHref": "",
+          "author": "Meghan Bartels",
+          "date": "November 18, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "This Halloween, amateur astronomers may be in for a dwarf planet treat",
+          "href": "https://www.sciencenews.org/article/halloween-astronomers-dwarf-planet",
+          "category": "",
+          "categoryHref": "",
+          "author": "Lisa Grossman",
+          "date": "October 30, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Physics",
+      "categoryHref": "https://www.sciencenews.org/topic/physics",
+      "stories": [
+        {
+          "title": "Record-low temperature created on China’s space station",
+          "href": "https://www.sciencenews.org/article/lowest-temperature-china-space-station",
+          "category": "",
+          "categoryHref": "",
+          "author": "Emily Conover",
+          "date": "November 5, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/space-station.jpg",
+          "alt": "A computer rendering of China's Tiangong space station orbiting Earth.",
+          "video": false
+        },
+        {
+          "title": "Why do flamingos dance while they eat? This scientist found out",
+          "href": "https://www.sciencenews.org/article/flamingos-dance-eat-scientist",
+          "category": "",
+          "categoryHref": "",
+          "author": "Erin Garcia de Jesús and Mandana Tadayon and Anna Mattson",
+          "date": "October 28, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "A nanoparticle revealed the tiny impact of a single gas atom",
+          "href": "https://www.sciencenews.org/article/nanoparticle-tiny-impact-gas-atom",
+          "category": "",
+          "categoryHref": "",
+          "author": "Emily Conover",
+          "date": "October 22, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "categoryHref": "https://www.sciencenews.org/topic/health-medicine",
+      "stories": [
+        {
+          "title": "Semaglutide could help manage obesity in young children",
+          "href": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+          "category": "",
+          "categoryHref": "",
+          "author": "Skyler Ware",
+          "date": "November 30, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/semaglutide.jpg",
+          "alt": "Hands holding the body and cap of a semaglutide injector pen.",
+          "video": false
+        },
+        {
+          "title": "The libido drug women want is testosterone",
+          "href": "https://www.sciencenews.org/article/libido-drug-women-want-is-testosterone",
+          "category": "",
+          "categoryHref": "",
+          "author": "Jamie Ducharme",
+          "date": "November 20, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "A fast-growing heart is good for the Grinch. People are another story",
+          "href": "https://www.sciencenews.org/article/growing-heart-grinch-people-christmas",
+          "category": "",
+          "categoryHref": "",
+          "author": "Tina Hesman Saey",
+          "date": "November 20, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Earth",
+      "categoryHref": "https://www.sciencenews.org/topic/earth",
+      "stories": [
+        {
+          "title": "How the Grand Canyon could have lost 1 billion years of geologic history",
+          "href": "https://www.sciencenews.org/article/grand-canyon-lost-history-giant-cliff",
+          "category": "",
+          "categoryHref": "",
+          "author": "Lucas Van Wyk Joel",
+          "date": "October 9, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/grand-canyon.jpg",
+          "alt": "A faint rainbow arcs over the exposed rock layers of the Grand Canyon.",
+          "video": false
+        },
+        {
+          "title": "Kilauea’s display is revealing why volcanoes spew like a fountain show",
+          "href": "https://www.sciencenews.org/article/kilauea-why-volcanoes-spew-fountains",
+          "category": "",
+          "categoryHref": "",
+          "author": "Carolyn Gramling",
+          "date": "October 8, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "Peru’s penguins are on the brink. A super El Niño could make it worse.",
+          "href": "https://www.sciencenews.org/article/desert-penguins-climate-el-nino",
+          "category": "",
+          "categoryHref": "",
+          "author": "Ana Elisa Sotelo",
+          "date": "September 28, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "category": "Science & Society",
+      "categoryHref": "https://www.sciencenews.org/topic/science-society",
+      "stories": [
+        {
+          "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
+          "href": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+          "category": "",
+          "categoryHref": "",
+          "author": "Nikk Ogasa",
+          "date": "November 30, 2026",
+          "excerpt": "",
+          "image": "/sites/sciencenews/images/satellites.jpg",
+          "alt": "Satellites are shown flying over the Earth",
+          "video": false
+        },
+        {
+          "title": "The notion of ‘positive masculinity’ is dividing the male studies field",
+          "href": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field",
+          "category": "",
+          "categoryHref": "",
+          "author": "Sujata Gupta",
+          "date": "November 23, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        },
+        {
+          "title": "Mitt & Ted recounts how a political odd couple changed U.S. health care",
+          "href": "https://www.sciencenews.org/article/mitt-and-ted-healthcare-podcast",
+          "category": "",
+          "categoryHref": "",
+          "author": "Lily Burton",
+          "date": "November 23, 2026",
+          "excerpt": "",
+          "image": "",
+          "alt": "",
+          "video": false
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "label": "Follow Science News on X",
+      "href": "https://twitter.com/sciencenews"
+    },
+    {
+      "label": "Follow Science News on Facebook",
+      "href": "https://facebook.com/sciencenews"
+    },
+    {
+      "label": "Follow Science News on Instagram",
+      "href": "https://www.instagram.com/sciencenewsmagazine/"
+    },
+    {
+      "label": "Follow Science News on TikTok",
+      "href": "https://www.tiktok.com/@sciencenewsofficial"
+    },
+    {
+      "label": "Follow Science News on Reddit",
+      "href": "https://www.reddit.com/u/Science_News"
+    },
+    {
+      "label": "Follow Science News on Threads",
+      "href": "https://www.threads.com/@sciencenewsmagazine"
+    }
+  ]
+}

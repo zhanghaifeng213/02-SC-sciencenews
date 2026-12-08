@@ -1,0 +1,292 @@
+.container { width: calc(100% - 60px); max-width: 1380px; margin-inline: auto; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skipLink { position: fixed; top: -100px; left: 20px; background: white; padding: 12px; z-index: 100; }
+.skipLink:focus { top: 10px; }
+.adSpace { height: 308px; }
+.subscriptionBar { min-height: 48px; display: flex; gap: 10px; justify-content: center; align-items: center; background: #245580; color: white; }
+.subscriptionBar > div { display: flex; align-items: center; gap: 14px; }
+.subscriptionBar strong { font-family: "GT America Extended", Arial, sans-serif; font-size: 16px; }
+.subscriptionBar span { font-size: 13px; font-weight: bold; }
+.coralButton, .blueButton { display: inline-flex; justify-content: center; align-items: center; font-family: "GT America Extended", Arial, sans-serif; text-transform: uppercase; font-size: 13px; letter-spacing: .5px; padding: 10px 20px; color: white; background: #f6543d; border: 0; line-height: 1.3; }
+.subscriptionBar .coralButton { padding-block: 6px; }
+.blueButton { background: #00529c; }
+.header { position: sticky; top: -1px; background: white; z-index: 20; border-bottom: 1px solid #31313b; }
+.utilityNav { display: flex; height: 36px; justify-content: flex-end; align-items: stretch; gap: 28px; border-bottom: 1px solid #31313b; font: 500 13px "GT America Extended", Arial, sans-serif; text-transform: uppercase; }
+.utilityNav > a, .utilityNav > button { display: flex; align-items: center; }
+.utilityNav button { background: none; border: 0; padding: 0; gap: 4px; text-transform: uppercase; }
+.utilityNav .desktopSearch { border-left: 1px solid #31313b; padding-left: 12px; margin-left: -16px; margin-right: -18px; color: #00529c; }
+.utilityNav .signIn { margin-right: -20px; }
+.utilityNav .donate { padding: 0 20px; background: #f6543d; color: white; font-size: 15px; }
+.mainNav { max-width: 1440px; margin: auto; height: 106px; padding: 16px 30px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: block; flex-shrink: 0; width: 300px; }
+.brand img { width: 300px; }
+.brand span { display: block; margin-top: 4px; text-align: center; font: 500 12px "GT America Extended", Arial, sans-serif; text-transform: uppercase; white-space: nowrap; }
+.topicNav { display: flex; align-items: center; gap: 28px; font: 500 15px "GT America Extended", Arial, sans-serif; text-transform: uppercase; }
+.topicItem { display: flex; align-items: center; position: relative; height: 80px; gap: 3px; }
+.topicItem > button { border: 0; padding: 3px 0; background: none; }
+.topicDropdown { position: absolute; top: 78px; right: 0; min-width: 225px; padding: 16px 22px; box-shadow: 0 5px 10px #0002; border: 1px solid #ddd; background: white; font-family: "GT America", Arial, sans-serif; font-size: 14px; text-transform: none; }
+.topicDropdown a { display: block; padding: 8px 0; }
+.mobileMenuButton, .mobileSearch, .mobileSignIn { display: none; }
+.menuPanel { position: absolute; top: 100%; left: 0; width: 100%; background: white; padding: 28px max(30px, calc((100vw - 1380px) / 2)); border-bottom: 1px solid #31313b; box-shadow: 0 8px 10px #0002; }
+.menuPanel > div { display: flex; flex-wrap: wrap; gap: 20px 40px; padding: 14px 0; }
+.menuPanel a { font-family: "GT America Extended", Arial, sans-serif; font-size: 15px; }
+.searchPanel { position: absolute; top: 100%; right: 0; width: 100%; padding: 26px 30px; border-bottom: 1px solid #31313b; background: white; box-shadow: 0 8px 10px #0002; }
+.searchPanel label { display: block; margin-bottom: 10px; }
+.searchPanel > div { display: flex; }
+.searchPanel input { border: 1px solid #9a9a9a; flex: 1; min-width: 0; padding: 10px; }
+.main { padding-top: 30px; }
+.featured { display: grid; grid-template-columns: minmax(0, 680fr) minmax(0, 309fr) minmax(0, 309fr); gap: 41px; padding-bottom: 64px; border-bottom: 1px solid #999; }
+.story { position: relative; min-width: 0; }
+.storyImage { display: block; position: relative; }
+.storyImage img { width: 100%; aspect-ratio: 680 / 383; object-fit: cover; }
+.story h3 { font-family: "Wulkan Text", Georgia, serif; font-size: 20px; line-height: 24px; font-weight: 500; }
+.category { font: 500 11px/16px "GT America Extended", Arial, sans-serif; color: #00529c; text-transform: uppercase; letter-spacing: .4px; }
+.meta { font-size: 12px; line-height: 16px; margin-top: 7px; }
+.excerpt { font-size: 16px; line-height: 23px; margin-top: 10px; }
+.leadStory h3 { font-size: 38px; line-height: 42px; padding-top: 10px; }
+.featuredMiddle h3 { padding-top: 5px; }
+.leadStory .category, .featuredMiddle .category { position: relative; margin-top: -18px; vertical-align: top; display: table; padding: 1px 5px 0 0; background: white; }
+.leadStory .category { font-size: 13px; }
+.leadStory .meta { margin-top: 12px; }
+.featuredMiddle, .featuredSide { position: relative; }
+.featuredMiddle::before, .featuredSide::before { position: absolute; content: ""; left: -21px; top: 0; bottom: 0; border-left: 1px solid #d5d5d5; }
+.featuredMiddle .story + .story, .featuredSide .story + .story { margin-top: 20px; border-top: 1px solid #d5d5d5; padding-top: 20px; }
+.featuredSide .storyImage { display: none; }
+.featuredSide .category { display: block; margin-bottom: 5px; }
+.trending { margin-top: 60px; text-align: center; }
+.main h2 { font: 500 46px/50px "Wulkan Text", Georgia, serif; }
+.trending h2 { text-align: left; margin-bottom: 12px; }
+.carousel { position: relative; padding-inline: 64px; }
+.carouselRail { display: flex; overflow-x: auto; gap: 20px; scroll-snap-type: x mandatory; scrollbar-width: none; text-align: left; }
+.carouselRail::-webkit-scrollbar { display: none; }
+.carouselRail > .story { flex: 0 0 calc((100% - 60px) / 4); scroll-snap-align: start; }
+.carouselRail .category { position: relative; display: table; margin-top: -16px; background: white; padding-right: 4px; }
+.previous, .next { position: absolute; top: 80px; border: 0; background: none; padding: 0; color: #f6543d; }
+.previous { left: 0; }
+.next { right: 0; }
+.previous svg, .next svg { width: 34px; height: 34px; stroke-width: 1; }
+.pagination { display: flex; gap: 5px; justify-content: center; margin: 38px 0 56px; }
+.pagination button { width: 6px; height: 6px; padding: 0; background: #c4c6cb; border-radius: 50%; border: 0; }
+.pagination button[aria-current] { background: #31313b; }
+.newsletter { max-width: 900px; margin: 90px auto 20px; padding: 12px 20px 20px; border-block: 1px solid #aaa; }
+.main .newsletter h2 { font: 400 16px/20px "GT America", Arial, sans-serif; }
+.newsletter h2 span { color: #f6543d; font-size: 25px; vertical-align: middle; margin-right: 5px; }
+.newsletter > p { font-size: 16px; line-height: 21px; }
+.newsletter form { display: flex; margin-top: 20px; }
+.newsletter input { border: 1px solid #999; flex: 1; min-width: 0; padding: 12px; font-size: 15px; }
+.newsletter button { background: #999b9d; color: white; font-family: "GT America Extended", Arial, sans-serif; font-weight: 500; border: 0; padding: 10px 24px; }
+.newsletter small { display: block; font-size: 12px; line-height: 17px; text-align: center; margin-top: 4px; }
+.spotlight { padding-bottom: 65px; margin-bottom: 50px; }
+.spotlight h2 { margin-bottom: 10px; }
+.spotlightBody { display: flex; align-items: center; }
+.spotlightBody > a { width: 58%; flex-shrink: 0; }
+.spotlightBody img { width: 100%; aspect-ratio: 800 / 450; object-fit: cover; }
+.spotlightCopy { width: 48%; margin-left: -6%; padding: 100px 40px; border: 30px solid #f3f6f9; background: white; position: relative; }
+.spotlightCopy h3 { font: 500 38px/42px "Wulkan Text", Georgia, serif; margin-bottom: 6px; }
+.spotlightCopy > p:not(.meta) { font-size: 16px; line-height: 24px; }
+.spotlightCopy > a { display: block; padding: 14px 0; border-top: 1px solid #ddd; font: 500 20px/24px "Wulkan Text", Georgia, serif; }
+.spotlightCopy .meta { font-size: 13px; line-height: 15px; margin-bottom: 20px; }
+.magazineSection { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: 70px; border-top: 1px solid #888; padding-top: 40px; margin-bottom: 76px; }
+.magazineSection h2 { margin-bottom: 12px; }
+.magazineBody { background: #f3f6f9; padding: 30px; display: flex; gap: 48px; align-items: center; }
+.magazineBody > a { width: 34%; flex-shrink: 0; }
+.magazineBody img { width: 100%; box-shadow: 2px 4px 6px #0002; }
+.magazineBody > div { text-align: center; flex: 1; }
+.issueMeta { font: 500 11px/17px "GT America Extended", Arial, sans-serif; color: #00529c; text-transform: uppercase; letter-spacing: .7px; margin-bottom: 7px; }
+.magazineBody h3 { font: 500 19px/23px "Wulkan Text", Georgia, serif; }
+.magazineBody .meta { font-size: 12px; }
+.magazineBody hr { border: 0; border-top: 1px solid #d4d9df; margin: 22px 0 15px; }
+.magazineBody .coralButton { margin-top: 20px; }
+.investors h2 { font-family: Georgia, serif; font-size: 47px; line-height: 44px; font-weight: bold; }
+.investors h2 span { display: block; font: 400 15px/18px "Wulkan Text", Georgia, serif; }
+.investors > div { background: #f3f6f9; padding: 40px; }
+.investors h3 { font: 500 18px/22px "Wulkan Text", Georgia, serif; padding-block: 10px; border-bottom: 1px solid #ddd; }
+.investors h3:last-child { border: 0; padding-bottom: 0; }
+.scientists { background: #100e10 url('/sites/sciencenews/images/sn10-bg.jpg') center / cover; color: white; padding: 36px 0 30px; text-align: center; }
+.scientists h2 { margin-bottom: 30px; }
+.scientistGrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 36px 20px; text-align: left; }
+.scientistGrid .story h3 { font-size: 20px; line-height: 24px; margin-top: 5px; }
+.scientists .blueButton { margin-top: 52px; }
+.play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 42px; height: 42px; background: #00529c; color: white; border-radius: 50%; display: grid; place-items: center; font-size: 18px; padding-left: 3px; }
+.follow { padding: 15px; background: #f3f6f9; margin-block: 50px; }
+.follow > div { text-align: center; background: #205c88 url('/sites/sciencenews/images/follow-bg.jpg') center / cover; color: white; padding: 18px; }
+.main .follow h2 { font-size: 28px; line-height: 38px; }
+.socialLinks { display: flex; justify-content: center; gap: 10px; align-items: center; }
+.socialLinks a { display: grid; place-items: center; width: 28px; height: 32px; }
+.socialLinks img { width: 22px; max-height: 23px; filter: brightness(0) invert(1); }
+.moreStories { margin-bottom: 80px; }
+.moreStories > h2 { margin-bottom: 30px; }
+.moreGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 80px 20px; }
+.groupTitle { color: #00529c; text-transform: uppercase; font: 500 12px/18px "GT America Extended", Arial, sans-serif; border-bottom: 1px solid #777; padding-bottom: 10px; margin-bottom: 10px; }
+.storyGroup .story h3 { margin-top: 12px; }
+.storyGroup .story { padding-bottom: 18px; }
+.storyGroup .story + .story { border-top: 1px solid #d5d5d5; margin-top: 18px; padding-top: 18px; }
+.storyGroup .meta { font-size: 13px; line-height: 15px; }
+.footer { background: #31313b; color: white; padding: 35px 30px 40px; border-bottom: 30px solid white; }
+.footerInner { max-width: 1380px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 30px 100px; }
+.footerAbout { max-width: 450px; }
+.footerAbout > a img { filter: invert(1); margin-bottom: 10px; }
+.footerAbout p { font-size: 12px; line-height: 16px; }
+.footerAbout > div { display: flex; gap: 25px; margin-top: 22px; font-size: 12px; }
+.footerColumns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.footerColumns h2 { font: 500 11px/16px "GT America Extended", Arial, sans-serif; text-transform: uppercase; margin: 6px 0 10px; }
+.footerColumns li { font-size: 12px; line-height: 24px; }
+.footerColumns .socialLinks { justify-content: flex-start; flex-wrap: wrap; max-width: 140px; gap: 4px 10px; margin-top: 10px; }
+.footerColumns .socialLinks a { width: 22px; height: 24px; }
+.footerColumns .socialLinks img { width: 17px; max-height: 18px; }
+.copyright { grid-column: 1 / -1; font-size: 10px; line-height: 17px; text-align: right; border-bottom: 1px solid #74747e; padding-bottom: 22px; }
+.copyright a { margin-left: 8px; }
+
+@media (min-width: 1600px) { .utilityNav { padding-right: calc((100vw - 1440px) / 2); } }
+@media (max-width: 1250px) and (min-width: 1024px) { .topicNav { gap: 15px; font-size: 12px; } .brand { width: 260px; } .brand span { font-size: 10px; } }
+@media (max-width: 1100px) {
+  .carouselRail > .story { flex-basis: calc((100% - 40px) / 3); }
+  .magazineSection { gap: 35px; }
+  .magazineBody { gap: 25px; }
+  .spotlightCopy { padding: 40px 25px; }
+}
+@media (max-width: 1023px) {
+  .adSpace, .utilityNav, .topicNav { display: none; }
+  .subscriptionBar { min-height: 69px; padding: 10px 14px; justify-content: space-between; gap: 20px; }
+  .subscriptionBar > div { display: block; }
+  .subscriptionBar strong { font-size: 14px; display: block; }
+  .subscriptionBar span { display: block; font-size: 10px; line-height: 13px; max-width: 210px; }
+  .subscriptionBar .coralButton { font-size: 9px; padding: 9px 12px; white-space: nowrap; }
+  .mainNav { height: 72px; padding: 15px 24px; justify-content: flex-start; gap: 20px; }
+  .brand { width: 210px; }
+  .brand span { display: none; }
+  .mobileMenuButton, .mobileSearch { display: block; border: 0; background: none; padding: 0; color: #00529c; }
+  .mobileSignIn { display: block; font: 500 11px "GT America Extended", Arial, sans-serif; text-transform: uppercase; margin-left: auto; white-space: nowrap; }
+  .featured { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 30px; }
+  .featuredSide { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+  .featuredSide .storyImage { display: block; }
+  .featuredSide .story { display: flex; gap: 20px; border-top: 1px solid #ddd; padding-top: 20px; }
+  .featuredSide .story + .story { margin-top: 0; }
+  .featuredSide .storyImage { width: 35%; flex-shrink: 0; }
+  .featuredSide::before { display: none; }
+  .leadStory h3 { font-size: 32px; line-height: 36px; }
+  .scientistGrid { grid-template-columns: repeat(3, 1fr); }
+  .main h2 { font-size: 36px; line-height: 44px; }
+  .magazineSection { grid-template-columns: 2fr 1fr; gap: 24px; }
+  .magazineBody { padding: 25px; flex-direction: column; gap: 25px; }
+  .magazineBody > a { width: 70%; }
+  .investors > div { padding: 24px; }
+  .moreGrid { grid-template-columns: repeat(2, 1fr); }
+  .footerInner { gap: 40px; }
+}
+@media (max-width: 767px) {
+  .container { width: calc(100% - 48px); }
+  .subscriptionBar { padding-inline: 10px; gap: 12px; }
+  .subscriptionBar span { max-width: 220px; }
+  .subscriptionBar strong { font-size: 13px; }
+  .subscriptionBar .coralButton { font-size: 8px; padding: 8px 10px; }
+  .mainNav { height: 39px; gap: 12px; padding: 0 10px 0 0; }
+  .brand { width: 132px; }
+  .mobileSignIn { font-size: 11px; }
+  .mobileMenuButton { display: grid; place-items: center; height: 39px; width: 40px; border-right: 1px solid #31313b; color: #31313b; }
+  .mobileMenuButton svg { width: 20px; height: 20px; }
+  .menuPanel { padding: 10px 24px 24px; max-height: calc(100dvh - 56px); overflow-y: auto; }
+  .menuPanel > div { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .searchPanel { padding: 20px 24px; }
+  .main { padding-top: 12px; }
+  .featured { display: block; padding-bottom: 0; border: 0; }
+  .story h3 { font-size: 18px; line-height: 22px; }
+  .category { font-size: 9px; line-height: 13px; letter-spacing: .2px; }
+  .meta { font-size: 10px; line-height: 14px; margin-top: 6px; }
+  .leadStory { margin-bottom: 20px; }
+  .leadStory .storyImage { margin-inline: 0; }
+  .leadStory .category { font-size: 10px; line-height: 15px; margin-top: -15px; }
+  .leadStory h3 { font-size: 22px; line-height: 24px; }
+  .excerpt { font-size: 14px; line-height: 18px; margin-top: 5px; }
+  .leadStory .meta { margin-top: 5px; font-size: 12px; line-height: 14px; }
+  .featuredMiddle::before { display: none; }
+  .featuredMiddle .story, .featuredSide .story { display: flex; gap: 8px; border-top: 1px solid #d5d5d5; padding-top: 20px; margin-top: 20px; }
+  .featuredMiddle .storyImage, .featuredSide .storyImage { width: 36%; flex-shrink: 0; }
+  .featuredMiddle .category { margin-top: 0; padding: 0; }
+  .featuredMiddle h3, .featuredSide h3 { font-size: 16px; line-height: 18px; padding-top: 0; }
+  .featuredMiddle .category, .featuredSide .category { font-size: 10px; line-height: 15px; }
+  .featuredMiddle .meta, .featuredSide .meta { font-size: 10px; line-height: 12px; margin-top: 5px; }
+  .featuredSide { display: block; }
+  .featuredSide .story + .story { margin-top: 20px; }
+  .featuredSide .category { margin-bottom: 0; }
+  .trending { margin-top: 60px; padding-top: 0; }
+  .main h2 { font-size: 28px; line-height: 33px; }
+  .trending h2 { font-size: 30px; margin-bottom: 16px; }
+  .carousel { padding-inline: 64px; }
+  .carouselRail { gap: 20px; }
+  .carouselRail > .story { flex-basis: 100%; }
+  .carouselRail .category { margin-top: -13px; }
+  .carouselRail .story h3 { font-size: 21px; line-height: 24px; }
+  .carouselRail .meta { font-size: 10px; line-height: 14px; }
+  .previous, .next { top: 78px; }
+  .previous svg, .next svg { width: 30px; height: 30px; }
+  .pagination { margin-block: 28px 36px; }
+  .blueButton, .coralButton { font-size: 11px; padding: 12px 18px; }
+  .newsletter { margin-top: 60px; padding: 10px 0 16px; }
+  .main .newsletter h2 { font-size: 14px; line-height: 19px; }
+  .newsletter > p { font-size: 13px; line-height: 17px; }
+  .newsletter form { margin-top: 18px; }
+  .newsletter input { font-size: 12px; padding: 10px; }
+  .newsletter button { padding: 10px 17px; font-size: 12px; }
+  .newsletter small { font-size: 9px; line-height: 13px; }
+  .spotlight { margin-top: 24px; padding-bottom: 40px; margin-bottom: 22px; }
+  .spotlight h2 { font-size: 30px; line-height: 39px; margin-bottom: 10px; }
+  .spotlightBody { display: block; }
+  .spotlightBody > a { display: block; width: 100%; }
+  .spotlightCopy { width: 100%; margin: 0; padding: 0 20px; border: 14px solid #f3f6f9; }
+  .spotlightCopy h3 { font-size: 22px; line-height: 24px; margin-bottom: 6px; }
+  .spotlightCopy > p:not(.meta) { font-size: 14px; line-height: 18px; }
+  .spotlightCopy .meta { font-size: 12px; line-height: 14px; margin-bottom: 0; }
+  .spotlightCopy > h3 { padding-top: 14px; }
+  .spotlightCopy > a { font-size: 16px; line-height: 18px; padding-block: 14px; }
+  .magazineSection { display: block; padding-top: 24px; margin-bottom: 36px; }
+  .magazineSection h2 { font-size: 30px; line-height: 39px; margin-bottom: 15px; }
+  .magazineBody { padding: 24px 12px 30px; gap: 24px; }
+  .magazineBody > a { width: 237px; max-width: 80%; }
+  .magazineBody h3 { font-size: 17px; line-height: 22px; }
+  .issueMeta { font-size: 8px; line-height: 13px; }
+  .magazineBody .meta { font-size: 10px; line-height: 14px; }
+  .magazineBody hr { margin-block: 18px 12px; }
+  .magazineBody .coralButton { margin-top: 20px; }
+  .investors { margin-top: 26px; }
+  .magazineSection .investors h2 { font-size: 41px; line-height: 35px; margin-bottom: 15px; }
+  .investors h2 span { font-size: 13px; line-height: 16px; }
+  .investors > div { padding: 30px 40px; }
+  .investors h3 { font-size: 16px; line-height: 18px; padding-block: 12px; }
+  .scientists { background-image: none; padding-block: 24px 30px; }
+  .scientists h2 { font-size: 30px; line-height: 39px; margin-bottom: 25px; }
+  .scientistGrid { display: block; }
+  .scientistGrid .story { display: flex; gap: 8px; margin-bottom: 19px; }
+  .scientistGrid .storyImage { width: 36%; flex-shrink: 0; }
+  .scientistGrid .story h3 { font-size: 16px; line-height: 19px; margin-top: 0; }
+  .play { width: 30px; height: 30px; font-size: 13px; }
+  .scientists .blueButton { margin-top: 12px; }
+  .follow { padding: 14px; margin-block: 42px; }
+  .follow > div { padding: 14px 5px; }
+  .main .follow h2 { font-size: 23px; line-height: 30px; }
+  .socialLinks { gap: 7px; }
+  .socialLinks a { width: 24px; height: 30px; }
+  .moreStories { margin-bottom: 42px; }
+  .moreStories > h2 { font-size: 30px; line-height: 39px; margin-bottom: 20px; }
+  .moreGrid { display: block; }
+  .storyGroup { margin-bottom: 36px; }
+  .groupTitle { font-size: 10px; line-height: 15px; padding-bottom: 8px; margin-bottom: 10px; }
+  .storyGroup .story h3 { font-size: 20px; line-height: 24px; margin-top: 10px; }
+  .storyGroup .story { padding-bottom: 0; }
+  .storyGroup .meta { font-size: 12px; line-height: 14px; }
+  .storyGroup .story + .story { display: none; }
+  .footer { padding: 32px 24px 28px; border-bottom-width: 16px; }
+  .footerInner { display: block; }
+  .footerAbout img { width: 170px; margin-bottom: 16px; }
+  .footerAbout p { font-size: 12px; line-height: 16px; }
+  .footerAbout > div { display: block; margin-top: 24px; font-size: 12px; }
+  .footerAbout > div a { display: block; margin-top: 14px; }
+  .footerColumns { display: block; margin-top: 32px; }
+  .footerColumns > div { margin-bottom: 28px; }
+  .footerColumns h2 { font-size: 11px; line-height: 16px; margin-bottom: 8px; }
+  .footerColumns li { font-size: 12px; line-height: 24px; }
+  .footerColumns .socialLinks { max-width: none; margin-top: 18px; gap: 15px; }
+  .copyright { margin-top: 34px; font-size: 10px; line-height: 17px; text-align: left; padding-bottom: 20px; }
+  .copyright p + p { margin-top: 10px; }
+  .copyright a { margin: 0 5px 0 0; }
+}

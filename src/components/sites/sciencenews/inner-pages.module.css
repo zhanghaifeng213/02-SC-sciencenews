@@ -1,0 +1,154 @@
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.eyebrow { color: #00529c; font: 500 11px/16px "GT America Extended", Arial, sans-serif; letter-spacing: .45px; text-transform: uppercase; }
+.articlePage, .listPage, .magazinePage, .standardPage { min-height: 60vh; }
+.articleHero { max-width: 1440px; margin: 0 auto 34px; }
+.articleHero > img { width: 100%; max-height: 542px; object-fit: cover; }
+.articleHero figcaption { max-width: 1380px; margin: 6px auto 0; display: flex; justify-content: flex-end; gap: 12px; color: #666; font-size: 10px; line-height: 13px; }
+.articleHero figcaption p { display: inline; }
+.articleHeader { width: min(680px, calc(100% - 48px)); margin: 0 auto 32px; text-align: center; }
+.articleHeader h1 { margin: 7px 0 8px; font: 500 46px/50px "Wulkan Text", Georgia, serif; }
+.deck { font: 400 21px/28px "Wulkan Text", Georgia, serif; }
+.articleByline { margin-top: 24px; font-size: 14px; }
+.articleHeader time { display: block; margin-top: 5px; font: 500 11px/16px "GT America Extended", Arial, sans-serif; text-transform: uppercase; }
+.articleLayout { width: min(960px, calc(100% - 48px)); margin: 0 auto 90px; display: grid; grid-template-columns: minmax(0, 680px) 220px; gap: 60px; align-items: start; }
+.richText { font-family: "Wulkan Text", Georgia, serif; font-size: 17px; line-height: 28px; }
+.richText p, .richText ul, .richText ol, .richText blockquote, .richText figure, .richText > div > div { margin: 0 0 22px; }
+.richText h2 { margin: 58px 0 17px; font-size: 29px; line-height: 34px; }
+.richText h3 { margin: 32px 0 12px; font-size: 22px; line-height: 27px; }
+.richText ul, .richText ol { padding-left: 24px; }
+.richText ul { list-style: disc; }
+.richText ol { list-style: decimal; }
+.richText a { color: #006bb6; text-decoration: underline; }
+.richText figure { margin-block: 32px; }
+.richText figure img, .richText > img { width: 100%; height: auto; }
+.richText figcaption { color: #666; font: 12px/17px "GT America", Arial, sans-serif; }
+.richText blockquote { padding: 18px 24px; background: #f3f0eb; border-left: 4px solid #f6543d; }
+.richText :global(.wp-block-sciencenews-content-sidebar) { padding: 25px; background: #efede8; }
+.richText :global(.embedded-reference) { padding: 17px; background: #edf4f8; border-left: 3px solid #00529c; font-family: "GT America", Arial, sans-serif; }
+.articleAside { position: sticky; top: 180px; margin-top: 120px; border-top: 1px solid #aaa; padding-top: 14px; font-size: 13px; line-height: 19px; }
+.articleAside h2 { font: 500 24px/28px "Wulkan Text", Georgia, serif; }
+.articleAside p { margin: 8px 0 12px; }
+.articleAside a { color: #00529c; font-weight: bold; }
+.citations { margin-top: 60px; padding-top: 20px; border-top: 1px solid #aaa; font-size: 14px; line-height: 21px; }
+.citations h2 { margin-top: 0; }
+.accessNotice { padding: 30px; background: #f3f6f9; border-top: 5px solid #00529c; font-family: "GT America", Arial, sans-serif; }
+.accessNotice h2 { margin: 0 0 14px; }
+.listPage, .magazinePage { width: min(1380px, calc(100% - 60px)); margin: 0 auto 90px; padding-top: 30px; }
+.listHeader { display: flex; justify-content: space-between; gap: 24px; align-items: end; padding-bottom: 20px; border-bottom: 1px solid #999; }
+.listHeader h1, .magazineHeader h1, .standardPage > h1 { font: 500 46px/52px "Wulkan Text", Georgia, serif; }
+.listHeader p { max-width: 620px; font-size: 16px; line-height: 23px; }
+.topicFeatured { display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, .65fr); gap: 40px; margin-top: 24px; padding-bottom: 38px; border-bottom: 1px solid #aaa; }
+.topicFeatured > div { border-left: 1px solid #ccc; padding-left: 25px; }
+.topicFeatured > div .itemCard + .itemCard { margin-top: 24px; padding-top: 24px; border-top: 1px solid #ddd; }
+.itemCard { min-width: 0; }
+.itemImage { display: block; margin-bottom: 9px; }
+.itemImage img { width: 100%; aspect-ratio: 330 / 186; object-fit: cover; }
+.itemCard h2 { margin-top: 3px; font: 500 21px/25px "Wulkan Text", Georgia, serif; }
+.summary { margin-top: 8px; font-size: 14px; line-height: 20px; }
+.byline { margin-top: 8px; font-size: 11px; line-height: 15px; }
+.prominentCard h2 { font-size: 38px; line-height: 41px; }
+.prominentCard .summary { font-size: 16px; line-height: 22px; }
+.newsletter { width: min(900px, 100%); margin: 42px auto; padding: 14px 0 18px; border-block: 1px solid #aaa; }
+.newsletter h2 { font-size: 15px; line-height: 20px; }
+.newsletter > p { font-size: 13px; }
+.newsletter form { display: flex; margin-top: 14px; }
+.newsletter input { min-width: 0; flex: 1; padding: 10px; border: 1px solid #999; }
+.newsletter button, .largeSearch button { padding: 10px 28px; border: 0; background: #999b9d; color: white; text-transform: uppercase; font-weight: bold; }
+.newsletter small { display: block; margin-top: 5px; text-align: center; font-size: 10px; }
+.storyListing { margin-top: 36px; }
+.storyListing > h2, .magazineGroup > h2 { margin-bottom: 28px; font: 500 40px/46px "Wulkan Text", Georgia, serif; }
+.storyListing > div { width: min(760px, 100%); margin-inline: auto; }
+.storyListing .itemCard, .collectionGrid .itemCard, .magazineGroup .itemCard { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 20px; padding: 23px 0; border-bottom: 1px solid #ddd; }
+.storyListing .itemCard { display: block; }
+.storyListing .itemImage { display: none; }
+.storyListing .itemImage, .collectionGrid .itemImage, .magazineGroup .itemImage { margin: 0; }
+.storyListing .itemCard:not(:has(.itemImage)), .collectionGrid .itemCard:not(:has(.itemImage)), .magazineGroup .itemCard:not(:has(.itemImage)) { display: block; padding-left: 230px; }
+.storyListing .itemCard h2, .collectionGrid .itemCard h2, .magazineGroup .itemCard h2 { font-size: 22px; line-height: 26px; }
+.collectionGrid { width: min(950px, 100%); margin: 25px auto 0; }
+.pager { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 40px; color: #00529c; }
+.pager span { display: contents; }
+.pager a { min-width: 28px; padding: 5px; text-align: center; }
+.pager a[aria-current] { color: #31313b; font-weight: bold; text-decoration: underline; }
+.pager i { color: #777; }
+.emptyState { padding: 80px 0; text-align: center; }
+.topicGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 30px; }
+.topicGrid article { padding: 25px; background: #f3f6f9; border-top: 4px solid #00529c; }
+.topicGrid h2 { font: 500 26px/31px "Wulkan Text", Georgia, serif; }
+.topicGrid p { margin: 10px 0 16px; font-size: 14px; line-height: 20px; }
+.topicGrid article > a { color: #00529c; font-size: 13px; font-weight: bold; }
+.magazineHeader { display: flex; justify-content: space-between; gap: 30px; align-items: end; padding-bottom: 20px; border-bottom: 1px solid #999; }
+.magazineHeader > div:last-child { display: flex; gap: 10px; }
+.magazineHeader p { color: #00529c; font: 500 11px/17px "GT America Extended", Arial, sans-serif; text-transform: uppercase; }
+.outlineButton { display: inline-flex; padding: 8px 13px; border: 1px solid #00529c; color: #00529c; font-size: 11px; text-transform: uppercase; }
+.issueLead { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 70px; align-items: center; padding: 42px 70px; background: #f3f6f9; }
+.issueLead > img { width: 100%; box-shadow: 3px 5px 10px #0003; }
+.issueLead .itemImage { display: none; }
+.issueLead .itemCard { text-align: center; padding: 15px 0; }
+.issueLead .itemCard + .itemCard { border-top: 1px solid #ccd4da; }
+.issueLead .prominentCard h2 { font-size: 26px; line-height: 31px; }
+.subscribeButton { display: table; margin: 18px auto 0; padding: 10px 26px; background: #f6543d; color: white; text-transform: uppercase; font-size: 12px; }
+.magazineTriptych { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 38px; }
+.magazineTriptych .magazineGroup > h2 { font-size: 28px; line-height: 34px; }
+.magazineTriptych .magazineGroup .itemCard { display: block; padding: 0; border: 0; }
+.magazineTriptych .magazineGroup .itemImage { margin-bottom: 9px; }
+.magazineGroup { margin-top: 55px; }
+.magazineGroup > div { width: min(950px, 100%); margin-inline: auto; }
+.magazineTriptych .magazineGroup > div { width: 100%; }
+.issueGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 35px; margin-top: 35px; }
+.issueGrid img { width: 100%; aspect-ratio: 445 / 575; object-fit: cover; box-shadow: 2px 4px 7px #0002; }
+.issueGrid h2 { margin-top: 12px; text-align: center; font: 500 20px/24px "Wulkan Text", Georgia, serif; }
+.standardPage { width: min(950px, calc(100% - 48px)); margin: 0 auto 90px; padding-top: 30px; }
+.standardPage > h1 { margin-bottom: 20px; text-align: center; }
+.standardHero { width: 100%; max-height: 520px; object-fit: cover; margin-bottom: 42px; }
+.standardPage > .richText { width: min(680px, 100%); margin: 0 auto; }
+.standardPage > .richText :global(.wp-block-columns) { display: flex; gap: 30px; }
+.largeSearch { display: flex; width: min(760px, 100%); margin: 45px auto; }
+.largeSearch input { min-width: 0; flex: 1; padding: 13px; border: 1px solid #999; }
+
+@media (max-width: 900px) {
+  .articleLayout { grid-template-columns: 1fr; }
+  .articleAside { display: none; }
+  .topicFeatured { grid-template-columns: 1fr 280px; gap: 24px; }
+  .topicGrid { grid-template-columns: repeat(2, 1fr); }
+  .issueLead { padding: 35px; gap: 35px; }
+  .issueGrid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 767px) {
+  .articleHero { margin-bottom: 22px; }
+  .articleHero > img { min-height: 210px; object-fit: cover; }
+  .articleHero figcaption { padding-inline: 16px; display: block; }
+  .articleHeader h1 { font-size: 32px; line-height: 35px; }
+  .deck { font-size: 18px; line-height: 24px; }
+  .articleLayout { margin-bottom: 55px; }
+  .richText { font-size: 17px; line-height: 27px; }
+  .richText h2 { margin-top: 44px; font-size: 26px; line-height: 31px; }
+  .listPage, .magazinePage { width: calc(100% - 48px); padding-top: 20px; margin-bottom: 55px; }
+  .listHeader { display: block; }
+  .listHeader h1, .magazineHeader h1, .standardPage > h1 { font-size: 34px; line-height: 40px; }
+  .listHeader p { margin-top: 8px; }
+  .topicFeatured { display: block; }
+  .topicFeatured > div { margin-top: 22px; padding: 22px 0 0; border: 0; border-top: 1px solid #ccc; }
+  .prominentCard h2 { font-size: 27px; line-height: 31px; }
+  .newsletter { margin-block: 32px; }
+  .newsletter form { display: block; }
+  .newsletter input, .newsletter button { width: 100%; }
+  .storyListing > h2, .magazineGroup > h2 { font-size: 30px; line-height: 36px; }
+  .storyListing .itemCard, .collectionGrid .itemCard, .magazineGroup .itemCard { grid-template-columns: 110px minmax(0, 1fr); gap: 12px; }
+  .storyListing .itemCard { display: block; }
+  .storyListing .itemCard:not(:has(.itemImage)), .collectionGrid .itemCard:not(:has(.itemImage)), .magazineGroup .itemCard:not(:has(.itemImage)) { padding-left: 0; }
+  .storyListing .summary, .collectionGrid .summary, .magazineGroup .summary { display: none; }
+  .storyListing .itemCard h2, .collectionGrid .itemCard h2, .magazineGroup .itemCard h2 { font-size: 18px; line-height: 21px; }
+  .topicGrid { grid-template-columns: 1fr; }
+  .magazineHeader { display: block; }
+  .magazineHeader > div:last-child { margin-top: 16px; }
+  .issueLead { display: block; padding: 28px 20px; }
+  .issueLead > img { width: min(260px, 80%); margin: 0 auto 30px; }
+  .magazineTriptych { display: block; }
+  .magazineTriptych .magazineGroup { margin-top: 38px; }
+  .issueGrid { grid-template-columns: repeat(2, 1fr); gap: 28px 18px; }
+  .standardPage { padding-top: 22px; }
+  .standardPage > .richText :global(.wp-block-columns) { display: block; }
+  .largeSearch { display: block; }
+  .largeSearch input, .largeSearch button { width: 100%; }
+}

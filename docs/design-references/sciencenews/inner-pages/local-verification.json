@@ -1,0 +1,570 @@
+[
+  {
+    "viewportName": "desktop",
+    "route": "/",
+    "status": 200,
+    "title": "Science News | The latest news from all areas of science",
+    "h1": "Science News — Independent journalism since 1921",
+    "overflow": false,
+    "localInternalLinks": 140,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/article/theoretical-physics-ai-calculation",
+    "status": 200,
+    "title": "Theoretical physicists brace for AI’s impact | Science News",
+    "h1": "Theoretical physicists brace for AI’s impact",
+    "overflow": false,
+    "localInternalLinks": 32,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/topic/physics",
+    "status": 200,
+    "title": "Physics | Science News",
+    "h1": "Physics",
+    "overflow": false,
+    "localInternalLinks": 62,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/topic/physics?page=2",
+    "status": 200,
+    "title": "Physics | Science News",
+    "h1": "Physics",
+    "overflow": false,
+    "localInternalLinks": 62,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/sn-magazine/december-2026",
+    "status": 200,
+    "title": "December 2026 | Science News",
+    "h1": "Current Issue",
+    "overflow": false,
+    "localInternalLinks": 82,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/sn-magazine",
+    "status": 200,
+    "title": "Science News Magazine | Science News",
+    "h1": "Science News Magazine",
+    "overflow": false,
+    "localInternalLinks": 48,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/all-stories/",
+    "status": 200,
+    "title": "All Stories | Science News",
+    "h1": "All Stories",
+    "overflow": false,
+    "localInternalLinks": 69,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/archive/2-million-year-old-man-speaks",
+    "status": 200,
+    "title": "The 2-Million-Year-Old Man Speaks | Science News",
+    "h1": "The 2-Million-Year-Old Man Speaks",
+    "overflow": false,
+    "localInternalLinks": 22,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/blog/context/murray-gell-mann-totalitarian-principle-modern-plato-plenitude",
+    "status": 200,
+    "title": "Murray Gell-Mann’s ‘totalitarian principle’ is the modern version of Plato’s plenitude | Science News",
+    "h1": "Murray Gell-Mann’s ‘totalitarian principle’ is the modern version of Plato’s plenitude",
+    "overflow": false,
+    "localInternalLinks": 23,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/investors-lab/the-dark-matter-in-your-dinner",
+    "status": 200,
+    "title": "The dark matter in your dinner | Science News",
+    "h1": "The dark matter in your dinner",
+    "overflow": false,
+    "localInternalLinks": 21,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/investors-lab/the-dark-matter-in-your-dinner",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/about-science-news",
+    "status": 200,
+    "title": "About Science News | Science News",
+    "h1": "About Science News",
+    "overflow": false,
+    "localInternalLinks": 33,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/search?s=physics",
+    "status": 200,
+    "title": "Search Science News | Science News",
+    "h1": "Search results for “physics”",
+    "overflow": false,
+    "localInternalLinks": 68,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/topics/",
+    "status": 200,
+    "title": "All Topics | Science News",
+    "h1": "All Topics",
+    "overflow": false,
+    "localInternalLinks": 38,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "desktop",
+    "route": "/bad-route-no-such-content",
+    "status": 404,
+    "title": "Science News | Science News",
+    "h1": "Page not found",
+    "overflow": false,
+    "localInternalLinks": 21,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/",
+    "status": 200,
+    "title": "Science News | The latest news from all areas of science",
+    "h1": "Science News — Independent journalism since 1921",
+    "overflow": false,
+    "localInternalLinks": 140,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/article/theoretical-physics-ai-calculation",
+    "status": 200,
+    "title": "Theoretical physicists brace for AI’s impact | Science News",
+    "h1": "Theoretical physicists brace for AI’s impact",
+    "overflow": false,
+    "localInternalLinks": 32,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/topic/physics",
+    "status": 200,
+    "title": "Physics | Science News",
+    "h1": "Physics",
+    "overflow": false,
+    "localInternalLinks": 62,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/topic/physics?page=2",
+    "status": 200,
+    "title": "Physics | Science News",
+    "h1": "Physics",
+    "overflow": false,
+    "localInternalLinks": 62,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/sn-magazine/december-2026",
+    "status": 200,
+    "title": "December 2026 | Science News",
+    "h1": "Current Issue",
+    "overflow": false,
+    "localInternalLinks": 82,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/sn-magazine",
+    "status": 200,
+    "title": "Science News Magazine | Science News",
+    "h1": "Science News Magazine",
+    "overflow": false,
+    "localInternalLinks": 48,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/all-stories/",
+    "status": 200,
+    "title": "All Stories | Science News",
+    "h1": "All Stories",
+    "overflow": false,
+    "localInternalLinks": 69,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/archive/2-million-year-old-man-speaks",
+    "status": 200,
+    "title": "The 2-Million-Year-Old Man Speaks | Science News",
+    "h1": "The 2-Million-Year-Old Man Speaks",
+    "overflow": false,
+    "localInternalLinks": 22,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/blog/context/murray-gell-mann-totalitarian-principle-modern-plato-plenitude",
+    "status": 200,
+    "title": "Murray Gell-Mann’s ‘totalitarian principle’ is the modern version of Plato’s plenitude | Science News",
+    "h1": "Murray Gell-Mann’s ‘totalitarian principle’ is the modern version of Plato’s plenitude",
+    "overflow": false,
+    "localInternalLinks": 23,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/investors-lab/the-dark-matter-in-your-dinner",
+    "status": 200,
+    "title": "The dark matter in your dinner | Science News",
+    "h1": "The dark matter in your dinner",
+    "overflow": false,
+    "localInternalLinks": 21,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/investors-lab/the-dark-matter-in-your-dinner",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/about-science-news",
+    "status": 200,
+    "title": "About Science News | Science News",
+    "h1": "About Science News",
+    "overflow": false,
+    "localInternalLinks": 33,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscription",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/search?s=physics",
+    "status": 200,
+    "title": "Search Science News | Science News",
+    "h1": "Search results for “physics”",
+    "overflow": false,
+    "localInternalLinks": 68,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/topics/",
+    "status": 200,
+    "title": "All Topics | Science News",
+    "h1": "All Topics",
+    "overflow": false,
+    "localInternalLinks": 38,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "viewportName": "mobile",
+    "route": "/bad-route-no-such-content",
+    "status": 404,
+    "title": "Science News | Science News",
+    "h1": "Page not found",
+    "overflow": false,
+    "localInternalLinks": 21,
+    "sourceInternalLinks": [
+      "https://www.sciencenews.org/subscription/",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/give?key=9MDONBUT",
+      "https://www.sciencenews.org/sign-in",
+      "https://www.sciencenews.org/subscribe1?key=9MFSUB&utm_source=sciencenews&utm_medium=footer&utm_campaign=sn-footer&tfa_3134=sn-footer",
+      "https://www.sciencenews.org/give-a-gift?key=9MFGIFT&utm_source=link&utm_medium=footer&utm_campaign=gift",
+      "https://www.sciencenews.org/give"
+    ],
+    "pageErrors": [],
+    "failedRequests": []
+  }
+]

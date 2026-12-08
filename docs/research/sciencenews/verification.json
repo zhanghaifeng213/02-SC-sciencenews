@@ -1,0 +1,230 @@
+[
+  {
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 1000,
+    "geometry": [
+      {
+        "name": "Featured Stories",
+        "top": 529,
+        "height": 652
+      },
+      {
+        "name": "Trending Stories",
+        "top": 1241,
+        "height": 478
+      },
+      {
+        "name": "✉ Sign up for our newsletter",
+        "top": 1809,
+        "height": 167
+      },
+      {
+        "name": "Spotlight on Health in 2026",
+        "top": 1995,
+        "height": 605
+      },
+      {
+        "name": "Science News Magazine and Investors Lab",
+        "top": 2650,
+        "height": 538
+      },
+      {
+        "name": "SN 10 — Scientists to Watch 2026",
+        "top": 3264,
+        "height": 742
+      },
+      {
+        "name": "Follow Science News",
+        "top": 4056,
+        "height": 136
+      },
+      {
+        "name": "More Stories",
+        "top": 4242,
+        "height": 1430
+      }
+    ],
+    "checks": {
+      "images": "pass",
+      "overflow": "pass",
+      "carousel": "pass",
+      "menu": "pass",
+      "search": "pass",
+      "newsletterValidation": "pass",
+      "runtimeErrors": [],
+      "failedResponses": []
+    }
+  },
+  {
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "geometry": [
+      {
+        "name": "Featured Stories",
+        "top": 121,
+        "height": 1075
+      },
+      {
+        "name": "Trending Stories",
+        "top": 1256,
+        "height": 408
+      },
+      {
+        "name": "✉ Sign up for our newsletter",
+        "top": 1724,
+        "height": 170
+      },
+      {
+        "name": "Spotlight on Health in 2026",
+        "top": 1918,
+        "height": 574
+      },
+      {
+        "name": "Science News Magazine and Investors Lab",
+        "top": 2514,
+        "height": 1130
+      },
+      {
+        "name": "SN 10 — Scientists to Watch 2026",
+        "top": 3680,
+        "height": 1097
+      },
+      {
+        "name": "Follow Science News",
+        "top": 4820,
+        "height": 116
+      },
+      {
+        "name": "More Stories",
+        "top": 4978,
+        "height": 2724
+      }
+    ],
+    "checks": {
+      "images": "pass",
+      "overflow": "pass",
+      "carousel": "pass",
+      "menu": "pass",
+      "search": "pass",
+      "newsletterValidation": "pass",
+      "runtimeErrors": [],
+      "failedResponses": []
+    }
+  },
+  {
+    "viewport": "wide",
+    "width": 1920,
+    "height": 1080,
+    "geometry": [
+      {
+        "name": "Featured Stories",
+        "top": 529,
+        "height": 652
+      },
+      {
+        "name": "Trending Stories",
+        "top": 1241,
+        "height": 478
+      },
+      {
+        "name": "✉ Sign up for our newsletter",
+        "top": 1809,
+        "height": 167
+      },
+      {
+        "name": "Spotlight on Health in 2026",
+        "top": 1995,
+        "height": 605
+      },
+      {
+        "name": "Science News Magazine and Investors Lab",
+        "top": 2650,
+        "height": 538
+      },
+      {
+        "name": "SN 10 — Scientists to Watch 2026",
+        "top": 3264,
+        "height": 742
+      },
+      {
+        "name": "Follow Science News",
+        "top": 4056,
+        "height": 136
+      },
+      {
+        "name": "More Stories",
+        "top": 4242,
+        "height": 1430
+      }
+    ],
+    "checks": {
+      "images": "pass",
+      "overflow": "pass",
+      "carousel": "pass",
+      "menu": "pass",
+      "search": "pass",
+      "newsletterValidation": "pass",
+      "runtimeErrors": [],
+      "failedResponses": []
+    }
+  },
+  {
+    "viewport": "tablet",
+    "width": 820,
+    "height": 1180,
+    "geometry": [
+      {
+        "name": "Featured Stories",
+        "top": 172,
+        "height": 947
+      },
+      {
+        "name": "Trending Stories",
+        "top": 1179,
+        "height": 439
+      },
+      {
+        "name": "✉ Sign up for our newsletter",
+        "top": 1708,
+        "height": 167
+      },
+      {
+        "name": "Spotlight on Health in 2026",
+        "top": 1895,
+        "height": 632
+      },
+      {
+        "name": "Science News Magazine and Investors Lab",
+        "top": 2577,
+        "height": 781
+      },
+      {
+        "name": "SN 10 — Scientists to Watch 2026",
+        "top": 3434,
+        "height": 1258
+      },
+      {
+        "name": "Follow Science News",
+        "top": 4742,
+        "height": 136
+      },
+      {
+        "name": "More Stories",
+        "top": 4928,
+        "height": 2815
+      }
+    ],
+    "checks": {
+      "images": "pass",
+      "overflow": "pass",
+      "carousel": "pass",
+      "menu": "pass",
+      "search": "pass",
+      "newsletterValidation": "pass",
+      "runtimeErrors": [],
+      "failedResponses": []
+    }
+  }
+]
