@@ -1,0 +1,562 @@
+[
+  {
+    "pattern": "/archive/:slug",
+    "sample": "/archive/new-approach-malaria",
+    "status": 200,
+    "location": null,
+    "title": "New Approach to Malaria | Science News",
+    "h1": "New Approach to Malaria"
+  },
+  {
+    "pattern": "/archive/:slug",
+    "sample": "/archive/science-fields-714",
+    "status": 200,
+    "location": null,
+    "title": "In Science Fields | Science News",
+    "h1": "In Science Fields"
+  },
+  {
+    "pattern": "/archive/:slug",
+    "sample": "/archive/immigration-selection",
+    "status": 200,
+    "location": null,
+    "title": "Immigration Selection Advocated by Eugenists | Science News",
+    "h1": "Immigration Selection Advocated by Eugenists"
+  },
+  {
+    "pattern": "/article/:slug",
+    "sample": "/article/kilauea-why-volcanoes-spew-fountains",
+    "status": 200,
+    "location": null,
+    "title": "Kilauea’s display is revealing why volcanoes spew like a fountain show | Science News",
+    "h1": "Kilauea’s display is revealing why volcanoes spew like a fountain show"
+  },
+  {
+    "pattern": "/article/:slug",
+    "sample": "/article/cells-detect-light-blind-vision",
+    "status": 200,
+    "location": null,
+    "title": "Gene therapy and special goggles give some blind people limited sight | Science News",
+    "h1": "Gene therapy and special goggles give some blind people limited sight"
+  },
+  {
+    "pattern": "/article/:slug",
+    "sample": "/article/experimental-drug-kills-fat-cells",
+    "status": 200,
+    "location": null,
+    "title": "An experimental drug kills fat cells, rather than shrinking them | Science News",
+    "h1": "An experimental drug kills fat cells, rather than shrinking them"
+  },
+  {
+    "pattern": "/sn-magazine/:slug",
+    "sample": "/sn-magazine/december-2026",
+    "status": 200,
+    "location": null,
+    "title": "December 2026 | Science News",
+    "h1": "Current Issue"
+  },
+  {
+    "pattern": "/sn-magazine/:slug",
+    "sample": "/sn-magazine/november-2026",
+    "status": 200,
+    "location": null,
+    "title": "November 2026 | Science News",
+    "h1": "Current Issue"
+  },
+  {
+    "pattern": "/sn-magazine/:slug",
+    "sample": "/sn-magazine/magazine-october-2026",
+    "status": 200,
+    "location": null,
+    "title": "October 2026 | Science News",
+    "h1": "Current Issue"
+  },
+  {
+    "pattern": "/blog/:category/:slug",
+    "sample": "/blog/culture-beaker/star-wars-narcissistic",
+    "status": 200,
+    "location": null,
+    "title": "How seeing ‘Star Wars’ satisfies your narcissistic tendencies | Science News",
+    "h1": "How seeing ‘Star Wars’ satisfies your narcissistic tendencies"
+  },
+  {
+    "pattern": "/blog/:category/:slug",
+    "sample": "/blog/context/eclipses-show-wrong-physics-can-give-right-results",
+    "status": 200,
+    "location": null,
+    "title": "Eclipses show wrong physics can give right results | Science News",
+    "h1": "Eclipses show wrong physics can give right results"
+  },
+  {
+    "pattern": "/blog/:category/:slug",
+    "sample": "/blog/science-ticker/heres-what-science-news-family-did-eclipse",
+    "status": 200,
+    "location": null,
+    "title": "Here’s what the Science News family did for the eclipse | Science News",
+    "h1": "Here’s what the Science News family did for the eclipse"
+  },
+  {
+    "pattern": "/learning/guide/component/:slug",
+    "sample": "/learning/guide/component/turning-down-the-heat",
+    "status": 200,
+    "location": null,
+    "title": "Turning down the heat | Science News",
+    "h1": "Turning down the heat"
+  },
+  {
+    "pattern": "/learning/guide/component/:slug",
+    "sample": "/learning/guide/component/tech-friendly-nail-polish",
+    "status": 200,
+    "location": null,
+    "title": "Tech-friendly nail polish | Science News",
+    "h1": "Tech-friendly nail polish"
+  },
+  {
+    "pattern": "/learning/guide/component/:slug",
+    "sample": "/learning/guide/component/cleaving-the-continent",
+    "status": 200,
+    "location": null,
+    "title": "Cleaving the continent | Science News",
+    "h1": "Cleaving the continent"
+  },
+  {
+    "pattern": "/century/milestone/:slug",
+    "sample": "/century/milestone/deuterium",
+    "status": 200,
+    "location": null,
+    "title": "Deuterium discovered | Science News",
+    "h1": "Deuterium discovered"
+  },
+  {
+    "pattern": "/century/milestone/:slug",
+    "sample": "/century/milestone/oldest-life",
+    "status": 200,
+    "location": null,
+    "title": "Oldest life | Science News",
+    "h1": "Oldest life"
+  },
+  {
+    "pattern": "/century/milestone/:slug",
+    "sample": "/century/milestone/age-of-the-universe",
+    "status": 200,
+    "location": null,
+    "title": "Age of the universe | Science News",
+    "h1": "Age of the universe"
+  },
+  {
+    "pattern": "/learning/guide/:slug",
+    "sample": "/learning/guide/t-rex-footprints-and-antibiotic-resistance",
+    "status": 200,
+    "location": null,
+    "title": "T. rex Footprints and Antibiotic Resistance | Science News",
+    "h1": "T. rex Footprints and Antibiotic Resistance"
+  },
+  {
+    "pattern": "/learning/guide/:slug",
+    "sample": "/learning/guide/electrified-rain-and-classifying-an-organism",
+    "status": 200,
+    "location": null,
+    "title": "Electrified Rain and Classifying an Organism | Science News",
+    "h1": "Electrified Rain and Classifying an Organism"
+  },
+  {
+    "pattern": "/learning/guide/:slug",
+    "sample": "/learning/guide/nail-polish-technology-and-continental-breakup",
+    "status": 200,
+    "location": null,
+    "title": "Nail Polish Technology and Continental Breakup | Science News",
+    "h1": "Nail Polish Technology and Continental Breakup"
+  },
+  {
+    "pattern": "/collections/:slug",
+    "sample": "/collections/voyager",
+    "status": 200,
+    "location": null,
+    "title": "Voyager | Science News",
+    "h1": "Voyager"
+  },
+  {
+    "pattern": "/collections/:slug",
+    "sample": "/collections/pi-day",
+    "status": 200,
+    "location": null,
+    "title": "Pi Day | Science News",
+    "h1": "Pi Day"
+  },
+  {
+    "pattern": "/collections/:slug",
+    "sample": "/collections/hubble-25",
+    "status": 200,
+    "location": null,
+    "title": "Hubble @ 25 | Science News",
+    "h1": "Hubble @ 25"
+  },
+  {
+    "pattern": "/author/:slug",
+    "sample": "/author/macon",
+    "status": 307,
+    "location": "/author/macon-morehouse",
+    "title": "Macon Morehouse | Science News",
+    "h1": ""
+  },
+  {
+    "pattern": "/author/:slug",
+    "sample": "/author/nikkogasa",
+    "status": 200,
+    "location": null,
+    "title": "Nikkogasa | Science News",
+    "h1": "Nikkogasa"
+  },
+  {
+    "pattern": "/author/:slug",
+    "sample": "/author/ashley",
+    "status": 307,
+    "location": "/author/ashley-yeager",
+    "title": "Ashley Yeager | Science News",
+    "h1": ""
+  },
+  {
+    "pattern": "/sponsored/:slug",
+    "sample": "/sponsored/hyperbaric-brain-injury-care",
+    "status": 200,
+    "location": null,
+    "title": "Science News | Science News",
+    "h1": "Building veteran brain injury care around hyperbaric oxygen: can it be done?"
+  },
+  {
+    "pattern": "/sponsored/:slug",
+    "sample": "/sponsored/conversations-with-maya-john-pardon",
+    "status": 200,
+    "location": null,
+    "title": "Science News | Science News",
+    "h1": "Conversations with Maya: John Pardon"
+  },
+  {
+    "pattern": "/sponsored/:slug",
+    "sample": "/sponsored/index-conversations-with-maya",
+    "status": 200,
+    "location": null,
+    "title": "Science News | Science News",
+    "h1": "Index: Conversations with Maya"
+  },
+  {
+    "pattern": "/topic/:slug",
+    "sample": "/topic/space",
+    "status": 200,
+    "location": null,
+    "title": "Space | Science News",
+    "h1": "Space"
+  },
+  {
+    "pattern": "/topic/:slug",
+    "sample": "/topic/astronomy",
+    "status": 200,
+    "location": null,
+    "title": "Astronomy | Science News",
+    "h1": "Astronomy"
+  },
+  {
+    "pattern": "/topic/:slug",
+    "sample": "/topic/earth",
+    "status": 200,
+    "location": null,
+    "title": "Earth | Science News",
+    "h1": "Earth"
+  },
+  {
+    "pattern": "/century/:theme",
+    "sample": "/century/about",
+    "status": 200,
+    "location": null,
+    "title": "Century of Science | Science News",
+    "h1": "About Century of Science"
+  },
+  {
+    "pattern": "/century/:theme",
+    "sample": "/century/sponsors",
+    "status": 200,
+    "location": null,
+    "title": "Century of Science | Science News",
+    "h1": "Partners"
+  },
+  {
+    "pattern": "/century/:theme",
+    "sample": "/century/milestones",
+    "status": 200,
+    "location": null,
+    "title": "Milestones | Science News",
+    "h1": "Milestones"
+  },
+  {
+    "pattern": "/about-science-news/:slug",
+    "sample": "/about-science-news/science-news-staff",
+    "status": 200,
+    "location": null,
+    "title": "Science News Staff | Science News",
+    "h1": "Science News Staff"
+  },
+  {
+    "pattern": "/about-science-news/:slug",
+    "sample": "/about-science-news/awards",
+    "status": 200,
+    "location": null,
+    "title": "Awards | Science News",
+    "h1": "Awards"
+  },
+  {
+    "pattern": "/about-science-news/:slug",
+    "sample": "/about-science-news/frequently-asked-questions",
+    "status": 200,
+    "location": null,
+    "title": "Frequently Asked Questions (FAQ) | Science News",
+    "h1": "Frequently Asked Questions (FAQ)"
+  },
+  {
+    "pattern": "/learning/category/:slug",
+    "sample": "/learning/category/data-analysis",
+    "status": 200,
+    "location": null,
+    "title": "Data Analysis | Science News",
+    "h1": "Data Analysis"
+  },
+  {
+    "pattern": "/learning/category/:slug",
+    "sample": "/learning/category/research-design",
+    "status": 200,
+    "location": null,
+    "title": "Research &amp;amp; Design | Science News",
+    "h1": "Research &amp;amp; Design"
+  },
+  {
+    "pattern": "/learning/category/:slug",
+    "sample": "/learning/category/literacy-practices",
+    "status": 200,
+    "location": null,
+    "title": "Literacy Practices | Science News",
+    "h1": "Literacy Practices"
+  },
+  {
+    "pattern": "/newsletters/:slug",
+    "sample": "/newsletters",
+    "status": 200,
+    "location": null,
+    "title": "email newsletter preferences and signup | Science News",
+    "h1": "email newsletter preferences and signup"
+  },
+  {
+    "pattern": "/newsletters/:slug",
+    "sample": "/newsletters/archive-coronavirus-update",
+    "status": 200,
+    "location": null,
+    "title": "Archive: Coronavirus Update | Science News",
+    "h1": "Archive: Coronavirus Update"
+  },
+  {
+    "pattern": "/",
+    "sample": "/",
+    "status": 200,
+    "location": null,
+    "title": "Science News | The latest news from all areas of science",
+    "h1": "Science News — Independent journalism since 1921"
+  },
+  {
+    "pattern": "/about-science-news",
+    "sample": "/about-science-news",
+    "status": 200,
+    "location": null,
+    "title": "About Science News | Science News",
+    "h1": "About Science News"
+  },
+  {
+    "pattern": "/ios-android-app",
+    "sample": "/ios-android-app",
+    "status": 200,
+    "location": null,
+    "title": "Download the Science News Magazine mobile app | Science News",
+    "h1": "Download the Science News Magazine mobile app"
+  },
+  {
+    "pattern": "/partners",
+    "sample": "/partners",
+    "status": 200,
+    "location": null,
+    "title": "Partners | Science News",
+    "h1": "Partners"
+  },
+  {
+    "pattern": "/investors-lab-signup-page-b",
+    "sample": "/investors-lab-signup-page-b",
+    "status": 200,
+    "location": null,
+    "title": "Investors Lab Signup Page – B | Science News",
+    "h1": "Investors Lab Signup Page – B"
+  },
+  {
+    "pattern": "/download-the-science-news-mobile-app-today",
+    "sample": "/download-the-science-news-mobile-app-today",
+    "status": 200,
+    "location": null,
+    "title": "Download the Science News Magazine mobile app today | Science News",
+    "h1": "Download the Science News Magazine mobile app today"
+  },
+  {
+    "pattern": "/investors-lab-signup-page",
+    "sample": "/investors-lab-signup-page",
+    "status": 200,
+    "location": null,
+    "title": "Investors Lab Signup Page | Science News",
+    "h1": "Investors Lab Signup Page"
+  },
+  {
+    "pattern": "/advertise-science-news",
+    "sample": "/advertise-science-news",
+    "status": 200,
+    "location": null,
+    "title": "Advertise in Science News | Science News",
+    "h1": "Advertise in Science News"
+  },
+  {
+    "pattern": "/permission-republish",
+    "sample": "/permission-republish",
+    "status": 200,
+    "location": null,
+    "title": "Permission to Republish | Science News",
+    "h1": "Permission to Republish"
+  },
+  {
+    "pattern": "/learning",
+    "sample": "/learning",
+    "status": 200,
+    "location": null,
+    "title": "Science News Learning | Science News",
+    "h1": "Science News Learning"
+  },
+  {
+    "pattern": "/learning/search",
+    "sample": "/learning/search",
+    "status": 200,
+    "location": null,
+    "title": "Search Learning | Science News",
+    "h1": "Search Learning"
+  },
+  {
+    "pattern": "/introducing-the-newly-redesigned-science-news",
+    "sample": "/introducing-the-newly-redesigned-science-news",
+    "status": 200,
+    "location": null,
+    "title": "Introducing the Newly Redesigned Science News | Science News",
+    "h1": "Introducing the Newly Redesigned Science News"
+  },
+  {
+    "pattern": "/year-end-2024-match",
+    "sample": "/year-end-2024-match",
+    "status": 200,
+    "location": null,
+    "title": "year end 2024 match | Science News",
+    "h1": "year end 2024 match"
+  },
+  {
+    "pattern": "/privacy-policy",
+    "sample": "/privacy-policy",
+    "status": 200,
+    "location": null,
+    "title": "Privacy Policy | Science News",
+    "h1": "Privacy Policy"
+  },
+  {
+    "pattern": "/terms-and-conditions-permissions",
+    "sample": "/terms-and-conditions-permissions",
+    "status": 200,
+    "location": null,
+    "title": "Republication Terms and Conditions | Science News",
+    "h1": "Republication Terms and Conditions"
+  },
+  {
+    "pattern": "/collections",
+    "sample": "/collections",
+    "status": 200,
+    "location": null,
+    "title": "Collections | Science News",
+    "h1": "Collections"
+  },
+  {
+    "pattern": "/terms-of-service",
+    "sample": "/terms-of-service",
+    "status": 200,
+    "location": null,
+    "title": "Terms of Service | Science News",
+    "h1": "Terms of Service"
+  },
+  {
+    "pattern": "/sn100",
+    "sample": "/sn100",
+    "status": 200,
+    "location": null,
+    "title": "Science News celebrates 100 years | Science News",
+    "h1": "Science News celebrates 100 years"
+  },
+  {
+    "pattern": "/now",
+    "sample": "/now",
+    "status": 200,
+    "location": null,
+    "title": "Science News Now symposium | Science News",
+    "h1": "Science News Now symposium"
+  },
+  {
+    "pattern": "/century",
+    "sample": "/century",
+    "status": 200,
+    "location": null,
+    "title": "Century of Science | Science News",
+    "h1": "Century of Science"
+  },
+  {
+    "pattern": "/educator-resources-terms-of-use",
+    "sample": "/educator-resources-terms-of-use",
+    "status": 200,
+    "location": null,
+    "title": "Educator Resources – Terms of Use | Science News",
+    "h1": "Educator Resources – Terms of Use"
+  },
+  {
+    "pattern": "/webinars",
+    "sample": "/webinars",
+    "status": 200,
+    "location": null,
+    "title": "Webinars | Science News",
+    "h1": "Webinars"
+  },
+  {
+    "pattern": "/all-stories",
+    "sample": "/all-stories",
+    "status": 200,
+    "location": null,
+    "title": "All Stories | Science News",
+    "h1": "All Stories"
+  },
+  {
+    "pattern": "/topics",
+    "sample": "/topics",
+    "status": 200,
+    "location": null,
+    "title": "All Topics | Science News",
+    "h1": "All Topics"
+  },
+  {
+    "pattern": "/sn-magazine",
+    "sample": "/sn-magazine",
+    "status": 200,
+    "location": null,
+    "title": "Science News Magazine | Science News",
+    "h1": "Science News Magazine"
+  },
+  {
+    "pattern": "/learning/guide",
+    "sample": "/learning/guide",
+    "status": 200,
+    "location": null,
+    "title": "Educator Guides | Science News",
+    "h1": "Educator Guides"
+  }
+]

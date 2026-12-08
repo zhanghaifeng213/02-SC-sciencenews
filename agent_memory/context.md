@@ -14,6 +14,7 @@
 - `docs/design-references/sciencenews/` 存放原站和本地桌面、移动端截图及验证结果。
 - `docs/research/sciencenews/` 存放页面范围、素材映射和实现边界。
 - `scripts/verify-sciencenews-inner.mjs` 验证代表性内页、分页、404 和响应式渲染。
+- `scripts/verify-sciencenews-coverage.mjs` 审阅完整站点地图并把 URL 归入动态路由模板或原站服务入口。
 
 ## 关键约定
 

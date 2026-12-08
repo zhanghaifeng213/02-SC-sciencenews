@@ -26,6 +26,10 @@ export type WpTerm = {
   count?: number;
   parent?: number;
 };
+export type Coauthor = WpTerm & {
+  avatar?: string;
+  description?: string;
+};
 export type WpItem = {
   id: number;
   date: string;
@@ -38,14 +42,14 @@ export type WpItem = {
   featured_media?: number;
   jetpack_featured_media_url?: string;
   meta?: Record<string, unknown>;
-  parsely?: { meta?: { author?: Array<{ name?: string }> | string[]; creator?: string[]; articleSection?: string } };
+  parsely?: { meta?: { author?: Array<{ name?: string; slug?: string }> | string[]; creator?: string[]; articleSection?: string } };
   _embedded?: {
     "wp:featuredmedia"?: WpMedia[];
     "wp:term"?: WpTerm[][];
   };
 };
 
-type CollectionResult<T> = { items: T[]; total: number; totalPages: number };
+export type CollectionResult<T> = { items: T[]; total: number; totalPages: number };
 
 function apiUrl(endpoint: string, params: Record<string, string | number | undefined>) {
   const url = new URL(`${apiRoot}/${endpoint}`);
@@ -55,7 +59,7 @@ function apiUrl(endpoint: string, params: Record<string, string | number | undef
   return url;
 }
 
-async function request(endpoint: string, params: Record<string, string | number | undefined>) {
+export async function request(endpoint: string, params: Record<string, string | number | undefined>) {
   const response = await fetch(apiUrl(endpoint, params), {
     next: { revalidate: 3600 },
     signal: AbortSignal.timeout(15_000),
@@ -87,7 +91,10 @@ export async function getPageByPath(pathname: string) {
   }) ?? null;
 }
 
-export async function getCollection(endpoint: string, params: Record<string, string | number | undefined> = {}): Promise<CollectionResult<WpItem>> {
+export async function getCollection(
+  endpoint: string,
+  params: Record<string, string | number | undefined> = {},
+): Promise<CollectionResult<WpItem>> {
   const response = await request(endpoint, { per_page: 12, page: 1, _embed: 1, _fields: listFields, ...params });
   if (!response) return { items: [], total: 0, totalPages: 0 };
   return {
@@ -107,6 +114,42 @@ export async function getTopic(slug: string) {
 export async function getTopics() {
   const response = await request("topic", { per_page: 100, hide_empty: 1, orderby: "name" });
   return response ? await response.json() as WpTerm[] : [];
+}
+
+export async function getCoauthor(slug: string) {
+  const [exactResponse, searchResponse] = await Promise.all([
+    request("coauthors", { slug: `cap-${slug}`, per_page: 5 }),
+    request("coauthors", { search: slug.replaceAll("-", " "), per_page: 100 }),
+  ]);
+  const exact = exactResponse ? await exactResponse.json() as Coauthor[] : [];
+  const search = searchResponse ? await searchResponse.json() as Coauthor[] : [];
+  return [...exact, ...search]
+    .sort((left, right) => (right.count ?? 0) - (left.count ?? 0))
+    .at(0) ?? null;
+}
+
+export async function getCollectionItems<T>(endpoint: string, params: Record<string, string | number | undefined> = {}) {
+  const response = await request(endpoint, { per_page: 100, page: 1, ...params });
+  if (!response) return { items: [] as T[], total: 0, totalPages: 0 };
+  const totalPages = Number(response.headers.get("x-wp-totalpages") ?? 0);
+  const items = await response.json() as T[];
+  if (totalPages <= 1) {
+    return { items, total: Number(response.headers.get("x-wp-total") ?? items.length), totalPages };
+  }
+  const remaining = await Promise.all(Array.from({ length: totalPages - 1 }, async (_, index) => {
+    const pageResponse = await request(endpoint, { per_page: 100, page: index + 2, ...params });
+    return pageResponse ? await pageResponse.json() as T[] : [];
+  }));
+  return {
+    items: [...items, ...remaining.flat()],
+    total: Number(response.headers.get("x-wp-total") ?? items.length),
+    totalPages,
+  };
+}
+
+export async function getCoauthors() {
+  const result = await getCollectionItems<Coauthor>("coauthors", { orderby: "name", order: "asc" });
+  return result.items;
 }
 
 export async function getPostsByIds(ids: number[]) {

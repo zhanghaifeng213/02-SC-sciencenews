@@ -1,0 +1,544 @@
+{
+  "generatedAt": "2026-12-08T14:12:00.947Z",
+  "sitemapShards": 606,
+  "uniqueUrls": 119392,
+  "coveredPrimaryUrls": 119361,
+  "serviceUrls": 31,
+  "failures": [],
+  "patterns": [
+    {
+      "pattern": "/archive/:slug",
+      "count": 82695,
+      "samples": [
+        "/archive/new-approach-malaria",
+        "/archive/science-fields-714",
+        "/archive/immigration-selection"
+      ]
+    },
+    {
+      "pattern": "/article/:slug",
+      "count": 27398,
+      "samples": [
+        "/article/kilauea-why-volcanoes-spew-fountains",
+        "/article/cells-detect-light-blind-vision",
+        "/article/experimental-drug-kills-fat-cells"
+      ]
+    },
+    {
+      "pattern": "/sn-magazine/:slug",
+      "count": 4915,
+      "samples": [
+        "/sn-magazine/december-2026",
+        "/sn-magazine/november-2026",
+        "/sn-magazine/magazine-october-2026"
+      ]
+    },
+    {
+      "pattern": "/blog/:category/:slug",
+      "count": 2906,
+      "samples": [
+        "/blog/culture-beaker/star-wars-narcissistic",
+        "/blog/context/eclipses-show-wrong-physics-can-give-right-results",
+        "/blog/science-ticker/heres-what-science-news-family-did-eclipse"
+      ]
+    },
+    {
+      "pattern": "/learning/guide/component/:slug",
+      "count": 581,
+      "samples": [
+        "/learning/guide/component/turning-down-the-heat",
+        "/learning/guide/component/tech-friendly-nail-polish",
+        "/learning/guide/component/cleaving-the-continent"
+      ]
+    },
+    {
+      "pattern": "/century/milestone/:slug",
+      "count": 396,
+      "samples": [
+        "/century/milestone/deuterium",
+        "/century/milestone/oldest-life",
+        "/century/milestone/age-of-the-universe"
+      ]
+    },
+    {
+      "pattern": "/learning/guide/:slug",
+      "count": 178,
+      "samples": [
+        "/learning/guide/t-rex-footprints-and-antibiotic-resistance",
+        "/learning/guide/electrified-rain-and-classifying-an-organism",
+        "/learning/guide/nail-polish-technology-and-continental-breakup"
+      ]
+    },
+    {
+      "pattern": "/collections/:slug",
+      "count": 77,
+      "samples": [
+        "/collections/voyager",
+        "/collections/pi-day",
+        "/collections/hubble-25"
+      ]
+    },
+    {
+      "pattern": "/author/:slug",
+      "count": 71,
+      "samples": [
+        "/author/macon",
+        "/author/nikkogasa",
+        "/author/ashley"
+      ]
+    },
+    {
+      "pattern": "/sponsored/:slug",
+      "count": 54,
+      "samples": [
+        "/sponsored/hyperbaric-brain-injury-care",
+        "/sponsored/conversations-with-maya-john-pardon",
+        "/sponsored/index-conversations-with-maya"
+      ]
+    },
+    {
+      "pattern": "/topic/:slug",
+      "count": 32,
+      "samples": [
+        "/topic/space",
+        "/topic/astronomy",
+        "/topic/earth"
+      ]
+    },
+    {
+      "pattern": "/century/:theme",
+      "count": 17,
+      "samples": [
+        "/century/about",
+        "/century/sponsors",
+        "/century/milestones"
+      ]
+    },
+    {
+      "pattern": "/about-science-news/:slug",
+      "count": 7,
+      "samples": [
+        "/about-science-news/science-news-staff",
+        "/about-science-news/awards",
+        "/about-science-news/frequently-asked-questions"
+      ]
+    },
+    {
+      "pattern": "/learning/category/:slug",
+      "count": 6,
+      "samples": [
+        "/learning/category/data-analysis",
+        "/learning/category/research-design",
+        "/learning/category/literacy-practices"
+      ]
+    },
+    {
+      "pattern": "/newsletters/:slug",
+      "count": 2,
+      "samples": [
+        "/newsletters",
+        "/newsletters/archive-coronavirus-update"
+      ]
+    },
+    {
+      "pattern": "/",
+      "count": 1,
+      "samples": [
+        "/"
+      ]
+    },
+    {
+      "pattern": "/subscribe1",
+      "count": 1,
+      "samples": [
+        "/subscribe1"
+      ]
+    },
+    {
+      "pattern": "/about-science-news",
+      "count": 1,
+      "samples": [
+        "/about-science-news"
+      ]
+    },
+    {
+      "pattern": "/ios-android-app",
+      "count": 1,
+      "samples": [
+        "/ios-android-app"
+      ]
+    },
+    {
+      "pattern": "/partners",
+      "count": 1,
+      "samples": [
+        "/partners"
+      ]
+    },
+    {
+      "pattern": "/investors-lab-signup-page-b",
+      "count": 1,
+      "samples": [
+        "/investors-lab-signup-page-b"
+      ]
+    },
+    {
+      "pattern": "/download-the-science-news-mobile-app-today",
+      "count": 1,
+      "samples": [
+        "/download-the-science-news-mobile-app-today"
+      ]
+    },
+    {
+      "pattern": "/investors-lab-signup-page",
+      "count": 1,
+      "samples": [
+        "/investors-lab-signup-page"
+      ]
+    },
+    {
+      "pattern": "/advertise-science-news",
+      "count": 1,
+      "samples": [
+        "/advertise-science-news"
+      ]
+    },
+    {
+      "pattern": "/permission-republish",
+      "count": 1,
+      "samples": [
+        "/permission-republish"
+      ]
+    },
+    {
+      "pattern": "/learning",
+      "count": 1,
+      "samples": [
+        "/learning"
+      ]
+    },
+    {
+      "pattern": "/learning/search",
+      "count": 1,
+      "samples": [
+        "/learning/search"
+      ]
+    },
+    {
+      "pattern": "/sign-in",
+      "count": 1,
+      "samples": [
+        "/sign-in"
+      ]
+    },
+    {
+      "pattern": "/introducing-the-newly-redesigned-science-news",
+      "count": 1,
+      "samples": [
+        "/introducing-the-newly-redesigned-science-news"
+      ]
+    },
+    {
+      "pattern": "/year-end-2024-match",
+      "count": 1,
+      "samples": [
+        "/year-end-2024-match"
+      ]
+    },
+    {
+      "pattern": "/donatenow",
+      "count": 1,
+      "samples": [
+        "/donatenow"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription-cta",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription-cta"
+      ]
+    },
+    {
+      "pattern": "/privacy-policy",
+      "count": 1,
+      "samples": [
+        "/privacy-policy"
+      ]
+    },
+    {
+      "pattern": "/terms-and-conditions-permissions",
+      "count": 1,
+      "samples": [
+        "/terms-and-conditions-permissions"
+      ]
+    },
+    {
+      "pattern": "/give",
+      "count": 1,
+      "samples": [
+        "/give"
+      ]
+    },
+    {
+      "pattern": "/subscribe1-print-digital-offer",
+      "count": 1,
+      "samples": [
+        "/subscribe1-print-digital-offer"
+      ]
+    },
+    {
+      "pattern": "/courtesy-subscribe",
+      "count": 1,
+      "samples": [
+        "/courtesy-subscribe"
+      ]
+    },
+    {
+      "pattern": "/collections",
+      "count": 1,
+      "samples": [
+        "/collections"
+      ]
+    },
+    {
+      "pattern": "/subscribe-courtesy",
+      "count": 1,
+      "samples": [
+        "/subscribe-courtesy"
+      ]
+    },
+    {
+      "pattern": "/renewal",
+      "count": 1,
+      "samples": [
+        "/renewal"
+      ]
+    },
+    {
+      "pattern": "/subscribe1-digital-annual",
+      "count": 1,
+      "samples": [
+        "/subscribe1-digital-annual"
+      ]
+    },
+    {
+      "pattern": "/print-subscribers-and-members",
+      "count": 1,
+      "samples": [
+        "/print-subscribers-and-members"
+      ]
+    },
+    {
+      "pattern": "/register-faq",
+      "count": 1,
+      "samples": [
+        "/register-faq"
+      ]
+    },
+    {
+      "pattern": "/thank-you",
+      "count": 1,
+      "samples": [
+        "/thank-you"
+      ]
+    },
+    {
+      "pattern": "/terms-of-service",
+      "count": 1,
+      "samples": [
+        "/terms-of-service"
+      ]
+    },
+    {
+      "pattern": "/subscription",
+      "count": 1,
+      "samples": [
+        "/subscription"
+      ]
+    },
+    {
+      "pattern": "/subscribe-to-science-news-2",
+      "count": 1,
+      "samples": [
+        "/subscribe-to-science-news-2"
+      ]
+    },
+    {
+      "pattern": "/subscribe-sciviz",
+      "count": 1,
+      "samples": [
+        "/subscribe-sciviz"
+      ]
+    },
+    {
+      "pattern": "/subscribe-print",
+      "count": 1,
+      "samples": [
+        "/subscribe-print"
+      ]
+    },
+    {
+      "pattern": "/two-ways-to-subscribe",
+      "count": 1,
+      "samples": [
+        "/two-ways-to-subscribe"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription-3",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription-3"
+      ]
+    },
+    {
+      "pattern": "/explores",
+      "count": 1,
+      "samples": [
+        "/explores"
+      ]
+    },
+    {
+      "pattern": "/sn100",
+      "count": 1,
+      "samples": [
+        "/sn100"
+      ]
+    },
+    {
+      "pattern": "/subscribe-to-explores",
+      "count": 1,
+      "samples": [
+        "/subscribe-to-explores"
+      ]
+    },
+    {
+      "pattern": "/subscription-2",
+      "count": 1,
+      "samples": [
+        "/subscription-2"
+      ]
+    },
+    {
+      "pattern": "/thank-you-sciviz",
+      "count": 1,
+      "samples": [
+        "/thank-you-sciviz"
+      ]
+    },
+    {
+      "pattern": "/now",
+      "count": 1,
+      "samples": [
+        "/now"
+      ]
+    },
+    {
+      "pattern": "/century",
+      "count": 1,
+      "samples": [
+        "/century"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription-paywall",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription-paywall"
+      ]
+    },
+    {
+      "pattern": "/monthly-mobile",
+      "count": 1,
+      "samples": [
+        "/monthly-mobile"
+      ]
+    },
+    {
+      "pattern": "/subscription-3",
+      "count": 1,
+      "samples": [
+        "/subscription-3"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription-email",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription-email"
+      ]
+    },
+    {
+      "pattern": "/monthly-subscription-2",
+      "count": 1,
+      "samples": [
+        "/monthly-subscription-2"
+      ]
+    },
+    {
+      "pattern": "/educator-resources-terms-of-use",
+      "count": 1,
+      "samples": [
+        "/educator-resources-terms-of-use"
+      ]
+    },
+    {
+      "pattern": "/webinars",
+      "count": 1,
+      "samples": [
+        "/webinars"
+      ]
+    },
+    {
+      "pattern": "/access-denied",
+      "count": 1,
+      "samples": [
+        "/access-denied"
+      ]
+    },
+    {
+      "pattern": "/all-stories",
+      "count": 1,
+      "samples": [
+        "/all-stories"
+      ]
+    },
+    {
+      "pattern": "/login",
+      "count": 1,
+      "samples": [
+        "/login"
+      ]
+    },
+    {
+      "pattern": "/topics",
+      "count": 1,
+      "samples": [
+        "/topics"
+      ]
+    },
+    {
+      "pattern": "/sn-magazine",
+      "count": 1,
+      "samples": [
+        "/sn-magazine"
+      ]
+    },
+    {
+      "pattern": "/learning/guide",
+      "count": 1,
+      "samples": [
+        "/learning/guide"
+      ]
+    }
+  ],
+  "unmapped": []
+}

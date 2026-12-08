@@ -68,6 +68,9 @@
 .pager { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 40px; color: #00529c; }
 .pager span { display: contents; }
 .pager a { min-width: 28px; padding: 5px; text-align: center; }
+.authorHeader { width: min(900px, 100%); margin: 65px auto 40px; padding-bottom: 28px; border-bottom: 1px solid #ddd; }
+.authorHeader h1 { font: 500 56px/60px "Wulkan Text", Georgia, serif; }
+.authorHeader p:last-child { margin-top: 14px; color: #555; }
 .pager a[aria-current] { color: #31313b; font-weight: bold; text-decoration: underline; }
 .pager i { color: #777; }
 .emptyState { padding: 80px 0; text-align: center; }

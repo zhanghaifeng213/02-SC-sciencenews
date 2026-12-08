@@ -1,6 +1,6 @@
 # Science News 内页实现范围
 
-更新日期为 2026-12-07。
+更新日期为 2026-12-08。
 
 ## 内容规模
 
@@ -17,7 +17,8 @@
 | Investors Lab | `/wp-json/wp/v2/investors_lab` | 103 |
 | 合计 | 以上七个集合 | 118,452 |
 
-站点地图索引包含 606 个分片。内容运行时按路径读取，公开集合保留在上游。
+当前站点地图索引包含 606 个分片、119,392 个唯一 URL。内容运行时按路径读取，公开集合保留在上游。
+其中 119,361 个公开内容路径归入本地动态模板，31 个登录、订阅、续订和捐款等服务入口继续指向原站。
 
 ## 路由映射
 
@@ -29,6 +30,27 @@
 | `/investors-lab/<slug>` | Investors Lab 详情模板 |
 | `/topic/<slug>` | 专题首页和分页列表 |
 | `/topics/` | 专题索引 |
+| `/author/<slug>` | 作者简介、文章列表和分页 |
+| `/collections` | 编辑精选集合索引 |
+| `/collections/<slug>` | 编辑精选文章与历史档案 |
+| `/learning` | Science News Learning 入口 |
+| `/learning/guide` | 教育指南索引 |
+| `/learning/guide/<slug>` | 教育指南详情 |
+| `/learning/guide/component` | 学习组件索引 |
+| `/learning/guide/component/<slug>` | 学习组件详情 |
+| `/learning/category/<slug>` | 学习资源分类 |
+| `/learning/search?s=<query>` | 学习资源搜索 |
+| `/century` | Century of Science 主题索引 |
+| `/century/<theme>` | Century 主题正文与关联内容 |
+| `/century/milestones` | Century 里程碑索引 |
+| `/century/milestone/<slug>` | Century 里程碑详情 |
+| `/century/connections` | Century 连接主题索引 |
+| `/century/connection/<slug>` | Century 连接主题页面 |
+| `/blog/<category>` | 博客分类列表 |
+| `/article-type/<slug>` | 文章类型集合 |
+| `/component-type/<slug>` | 学习组件类型集合 |
+| `/newsletters` | Newsletter 信息页 |
+| `/newsletters/<slug>` | Newsletter 归档页 |
 | `/sn-magazine` | 期刊归档 |
 | `/sn-magazine/<slug>` | 期刊封面、分组目录和 PDF 链接 |
 | `/all-stories/` | 全部文章分页列表 |
@@ -56,6 +78,8 @@
 
 ## 验证
 
+`scripts/verify-sciencenews-coverage.mjs` 读取完整站点地图，按路由模板分类全部 URL，并抽样请求每个模式。最近一次报告读取 606 个分片，未发现未映射路径或站点地图读取失败。70 个模板样例中 68 个返回 200，2 个作者旧地址返回预期 307 重定向，没有 404、500 或请求失败。
+
 `scripts/verify-sciencenews-inner.mjs` 在 1440px 桌面和 390px 手机视口验证以下路径。
 
 - 首页
@@ -69,6 +93,10 @@
 - 普通信息页
 - 搜索结果
 - 专题索引
+- 作者索引、作者页、编辑精选
+- Science News Learning 与学习分类
+- Century of Science、里程碑与连接页面
+- Newsletter 首页与归档
 - 不存在的路径
 
-生产预览 `http://127.0.0.1:3002` 的矩阵结果保存在 `docs/design-references/sciencenews/inner-pages/local-verification.json`。全部有效页面返回 200，未知路径返回 404，无横向溢出、页面运行时错误或实际请求失败。
+生产预览 `http://127.0.0.1:3002` 的 64 项矩阵结果保存在 `docs/design-references/sciencenews/inner-pages/local-verification.json`。62 个有效页面返回 200，2 个未知路径返回预期 404，无横向溢出、页面运行时错误或实际请求失败。
