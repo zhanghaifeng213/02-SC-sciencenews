@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
@@ -74,3 +75,4 @@ try {
 } finally {
   await browser.close();
 }
+execFileSync(process.execPath, ["scripts/compress-sciencenews-screenshots.mjs"], { stdio: "inherit" });

@@ -19,8 +19,14 @@
 
 ## 参考资料
 
-- 原站桌面/移动端参考截图：`docs/design-references/sciencenews/home-*-*.png`
-- 本地四视口截图：`docs/design-references/sciencenews/local-*-*.png`
+- 原站桌面/移动端参考截图：`docs/design-references/sciencenews/home-*-*.png`，文件内容为 WebP，扩展名沿用 PNG 以保持引用兼容。
+- 本地四视口截图：`docs/design-references/sciencenews/local-*-*.png`，文件内容为 WebP，扩展名沿用 PNG 以保持引用兼容。
+
+## 截图压缩
+
+- 截图使用质量 86 的 WebP 编码。
+- 高度超过 WebP 16383 像素上限的截图会等比缩至 16380 像素。
+- 验证和检查脚本生成截图后会自动调用 `scripts/compress-sciencenews-screenshots.mjs`。
 - 原站样式快照：`docs/research/sciencenews/source-home.min.css`
 - DOM 检查数据：`docs/design-references/sciencenews/*-inspection.json`
 

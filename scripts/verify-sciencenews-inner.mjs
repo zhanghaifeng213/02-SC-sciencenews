@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { mkdir, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import path from "node:path";
@@ -83,6 +84,7 @@ for (const [viewportName, viewport] of viewports) {
   await page.close();
 }
 await browser.close();
+execFileSync(process.execPath, ["scripts/compress-sciencenews-screenshots.mjs"], { stdio: "inherit" });
 await writeFile(path.join(output, "local-verification.json"), JSON.stringify(results, null, 2));
 console.log(JSON.stringify(results, null, 2));
 
