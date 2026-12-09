@@ -21,7 +21,8 @@ import {
   type WpItem,
   type WpTerm,
 } from "./sn-api";
-import { localHref, sourceHref } from "./urls";
+import { localHref, scienceNewsOrigin, sourceHref } from "./urls";
+import content from "./content.json";
 import styles from "./inner-pages.module.css";
 
 type SearchValues = Record<string, string | string[] | undefined>;
@@ -120,6 +121,57 @@ function PageShell({ children }: { children: React.ReactNode }) {
   return <><Header />{children}<Footer /></>;
 }
 
+function ShareButtons({ title, url }: { title: string; url: string }) {
+  const encoded = encodeURIComponent(url);
+  const text = encodeURIComponent(title);
+  const links = [
+    { label: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${encoded}` },
+    { label: "X", href: `https://twitter.com/intent/tweet?url=${encoded}&text=${text}` },
+    { label: "Reddit", href: `https://www.reddit.com/submit?url=${encoded}&title=${text}` },
+    { label: "Email", href: `mailto:?subject=${text}&body=${encoded}` },
+  ];
+  return <div className={styles.shareButtons}>
+    <span>Share this:</span>
+    {links.map((link) => <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" aria-label={`Share on ${link.label}`}>{link.label}</a>)}
+  </div>;
+}
+
+function PopularStories() {
+  const popular = content.trending.slice(0, 5);
+  return <div className={styles.popularStories}>
+    <h2>Popular Stories</h2>
+    <ol>{popular.map((story, index) => <li key={story.href}>
+      <a href={localHref(story.href)}><span className={styles.popularNumber}>{index + 1}</span>{story.title}</a>
+    </li>)}</ol>
+  </div>;
+}
+
+async function MoreOnTopic({ topic }: { topic: WpTerm }) {
+  const result = await getCollection("posts", { topic: topic.id, per_page: 4 });
+  if (!result.items.length) return null;
+  return <section className={styles.moreOnTopic} aria-label={`More stories from ${topic.name}`}>
+    <h2>More Stories from Science News on <a href={`/topic/${topic.slug}`}>{topic.name}</a></h2>
+    <div>{result.items.map((item) => <ItemCard key={item.id} item={item} />)}</div>
+  </section>;
+}
+
+async function AuthorBio({ item }: { item: WpItem }) {
+  const authors = authorsOf(item);
+  const first = authors[0];
+  if (!first?.slug) return null;
+  const author = await getCoauthor(first.slug);
+  if (!author) return null;
+  const displayName = author.name.split("-").map((part) => part ? `${part[0].toUpperCase()}${part.slice(1)}` : part).join(" ");
+  return <div className={styles.authorBio}>
+    <div className={styles.authorBioInner}>
+      <div className={styles.authorBioCopy}>
+        <h2>About <Link href={`/author/${author.slug.replace(/^cap-/, "")}`}>{displayName}</Link></h2>
+        {author.description && <p>{plainText(author.description)}</p>}
+      </div>
+    </div>
+  </div>;
+}
+
 async function ArticlePage({ item }: { item: WpItem }) {
   const media = featuredMedia(item);
   const topic = topicOf(item);
@@ -128,6 +180,7 @@ async function ArticlePage({ item }: { item: WpItem }) {
   const restricted = Boolean(access);
   const citations = typeof item.meta?.article_citations === "string" ? cleanHtml(item.meta.article_citations) : "";
   const body = cleanHtml(item.content?.rendered);
+  const articleUrl = `${scienceNewsOrigin}${new URL(item.link).pathname}`;
 
   return <PageShell>
     <main id="content" className={styles.articlePage}>
@@ -143,17 +196,27 @@ async function ArticlePage({ item }: { item: WpItem }) {
         <time dateTime={item.date}>{formatDate(item.date)} at {new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit" }).format(new Date(item.date))}</time>
       </header>
       <div className={styles.articleLayout}>
-        <article className={styles.richText}>
-          {restricted ? <div className={styles.accessNotice}>
-            <h2>Subscriber access</h2>
-            <p>This story is marked as subscriber-only by Science News. The local clone does not bypass account or payment access.</p>
-            {excerptOf(item) && <p>{excerptOf(item)}</p>}
-            <a href={sourceHref(new URL(item.link).pathname)}>Open the original story</a>
-          </div> : <div dangerouslySetInnerHTML={{ __html: body }} />}
-          {!restricted && citations && <section className={styles.citations}><h2>Citations</h2><div dangerouslySetInnerHTML={{ __html: citations }} /></section>}
-        </article>
-        <aside className={styles.articleAside}><h2>Science News</h2><p>Independent journalism about science, medicine and technology since 1921.</p><Link href="/all-stories/">Browse more stories</Link></aside>
+        <div>
+          <article className={styles.richText}>
+            {restricted ? <div className={styles.accessNotice}>
+              <h2>Subscriber access</h2>
+              <p>This story is marked as subscriber-only by Science News. The local clone does not bypass account or payment access.</p>
+              {excerptOf(item) && <p>{excerptOf(item)}</p>}
+              <a href={sourceHref(new URL(item.link).pathname)}>Open the original story</a>
+            </div> : <div dangerouslySetInnerHTML={{ __html: body }} />}
+            {!restricted && citations && <section className={styles.citations}><h2>Citations</h2><div dangerouslySetInnerHTML={{ __html: citations }} /></section>}
+          </article>
+          <ShareButtons title={titleOf(item)} url={articleUrl} />
+          {!restricted && <AuthorBio item={item} />}
+        </div>
+        <aside className={styles.articleSidebar}>
+          <div className={styles.sidebarSticky}>
+            <div className={styles.sidebarAbout}><h2>Science News</h2><p>Independent journalism about science, medicine and technology since 1921.</p><Link href="/all-stories/">Browse more stories</Link></div>
+            <PopularStories />
+          </div>
+        </aside>
       </div>
+      {topic && <MoreOnTopic topic={topic} />}
     </main>
   </PageShell>;
 }
@@ -171,11 +234,14 @@ async function TopicPage({ term, searchParams }: { term: WpTerm; searchParams: S
         <div>{featured.slice(1).map((item) => <ItemCard key={item.id} item={item} />)}</div>
       </section>}
       {current === 1 && <Newsletter />}
-      <section className={styles.storyListing} aria-labelledby="more-stories-title">
-        <h2 id="more-stories-title">More Stories in {term.name}</h2>
-        <div>{stories.map((item) => <ItemCard key={item.id} item={item} />)}</div>
-      </section>
-      <Pager pathname={`/topic/${term.slug}`} current={current} totalPages={result.totalPages} />
+      <div className={styles.topicListing}>
+        <section className={styles.storyListing} aria-labelledby="more-stories-title">
+          <h2 id="more-stories-title">More Stories in {term.name}</h2>
+          <div>{stories.map((item) => <ItemCard key={item.id} item={item} />)}</div>
+          <Pager pathname={`/topic/${term.slug}`} current={current} totalPages={result.totalPages} />
+        </section>
+        <aside className={styles.topicSidebar}><PopularStories /></aside>
+      </div>
     </main>
   </PageShell>;
 }

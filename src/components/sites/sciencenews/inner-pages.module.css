@@ -25,10 +25,35 @@
 .richText blockquote { padding: 18px 24px; background: #f3f0eb; border-left: 4px solid #f6543d; }
 .richText :global(.wp-block-sciencenews-content-sidebar) { padding: 25px; background: #efede8; }
 .richText :global(.embedded-reference) { padding: 17px; background: #edf4f8; border-left: 3px solid #00529c; font-family: "GT America", Arial, sans-serif; }
-.articleAside { position: sticky; top: 180px; margin-top: 120px; border-top: 1px solid #aaa; padding-top: 14px; font-size: 13px; line-height: 19px; }
-.articleAside h2 { font: 500 24px/28px "Wulkan Text", Georgia, serif; }
-.articleAside p { margin: 8px 0 12px; }
-.articleAside a { color: #00529c; font-weight: bold; }
+.articleSidebar { position: relative; }
+.sidebarSticky { position: sticky; top: 180px; margin-top: 120px; border-top: 1px solid #aaa; padding-top: 14px; }
+.sidebarAbout { font-size: 13px; line-height: 19px; margin-bottom: 30px; }
+.sidebarAbout h2 { font: 500 24px/28px "Wulkan Text", Georgia, serif; }
+.sidebarAbout p { margin: 8px 0 12px; }
+.sidebarAbout a { color: #00529c; font-weight: bold; }
+.shareButtons { display: flex; align-items: center; gap: 16px; padding: 20px 0; border-top: 1px solid #ddd; margin-top: 30px; font: 500 11px/16px "GT America Extended", Arial, sans-serif; text-transform: uppercase; letter-spacing: .3px; }
+.shareButtons span { color: #666; }
+.shareButtons a { color: #00529c; text-decoration: none; font-size: 11px; }
+.shareButtons a:hover { text-decoration: underline; }
+.authorBio { margin-top: 40px; padding: 24px 0; border-top: 1px solid #ddd; }
+.authorBioInner { display: flex; gap: 20px; align-items: flex-start; }
+.authorBioCopy h2 { font: 500 18px/22px "Wulkan Text", Georgia, serif; margin-bottom: 8px; }
+.authorBioCopy h2 a { color: #00529c; text-decoration: none; }
+.authorBioCopy p { font-size: 14px; line-height: 21px; color: #444; margin: 0; }
+.popularStories { margin-top: 24px; padding-top: 20px; border-top: 1px solid #ddd; }
+.popularStories h2 { font: 500 18px/22px "Wulkan Text", Georgia, serif; margin-bottom: 14px; }
+.popularStories ol { list-style: none; padding: 0; margin: 0; counter-reset: none; }
+.popularStories li { padding: 10px 0; border-bottom: 1px solid #eee; }
+.popularStories li a { display: flex; gap: 10px; align-items: flex-start; text-decoration: none; color: #31313b; font: 500 14px/19px "GT America", Arial, sans-serif; }
+.popularStories li a:hover { color: #00529c; }
+.popularNumber { flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; background: #00529c; color: white; font-size: 11px; font-weight: bold; border-radius: 50%; }
+.moreOnTopic { width: min(960px, calc(100% - 48px)); margin: 0 auto 60px; padding-top: 30px; border-top: 1px solid #aaa; }
+.moreOnTopic h2 { font: 500 28px/34px "Wulkan Text", Georgia, serif; margin-bottom: 20px; }
+.moreOnTopic h2 a { color: #00529c; text-decoration: none; }
+.moreOnTopic h2 a:hover { text-decoration: underline; }
+.moreOnTopic > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.topicListing { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 40px; align-items: start; }
+.topicSidebar { position: sticky; top: 100px; }
 .citations { margin-top: 60px; padding-top: 20px; border-top: 1px solid #aaa; font-size: 14px; line-height: 21px; }
 .citations h2 { margin-top: 0; }
 .accessNotice { padding: 30px; background: #f3f6f9; border-top: 5px solid #00529c; font-family: "GT America", Arial, sans-serif; }
@@ -110,11 +135,14 @@
 
 @media (max-width: 900px) {
   .articleLayout { grid-template-columns: 1fr; }
-  .articleAside { display: none; }
+  .articleSidebar { display: none; }
   .topicFeatured { grid-template-columns: 1fr 280px; gap: 24px; }
   .topicGrid { grid-template-columns: repeat(2, 1fr); }
   .issueLead { padding: 35px; gap: 35px; }
   .issueGrid { grid-template-columns: repeat(3, 1fr); }
+  .topicListing { grid-template-columns: 1fr; }
+  .topicSidebar { display: none; }
+  .moreOnTopic > div { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 767px) {
